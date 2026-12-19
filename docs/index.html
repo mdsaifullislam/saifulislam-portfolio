@@ -85,7 +85,7 @@ header .say-hi .in{min-width:150px;min-height:44px;padding:10px 22px}
 .mobile-nav a{display:block;padding:10px 2px;text-decoration:none;font-weight:600;border-top:1px solid var(--line)}
 header.open .mobile-nav{display:block}
 /* hero */
-.hero{position:relative;min-height:100svh;padding:0;display:flex;flex-direction:column;align-items:center;text-align:center;background:url("images/valley-day.webp") center/cover no-repeat;image-rendering:pixelated;overflow:hidden}
+.hero{position:relative;height:100svh;min-height:640px;padding:0;display:flex;flex-direction:column;align-items:center;text-align:center;background:url("images/valley-day.webp") center/cover no-repeat;image-rendering:pixelated;overflow:hidden}
 .hero-inner{position:relative;z-index:3;pointer-events:none;padding:21vh 24px 0;max-width:1280px;width:100%}
 .hero-inner a{pointer-events:auto}
 .hero h1{font-size:clamp(2.7rem,6.4vw,6.4rem);letter-spacing:.005em;line-height:1.04;color:var(--ink);max-width:1180px;margin:0 auto;text-wrap:balance}
@@ -752,7 +752,7 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
   function heroSize(){return{w:hero.clientWidth,h:hero.clientHeight};}
   function clampPos(x,y){
     var s=heroSize();
-    return{x:Math.max(46,Math.min(s.w-46,x)),y:Math.max(s.h*0.78,Math.min(s.h-34,y))};
+    return{x:Math.max(46,Math.min(s.w-46,x)),y:Math.max(s.h-150,Math.min(s.h-36,y))};
   }
   function render(){
     charEl.style.transform="translate("+pos.x+"px,"+pos.y+"px) translate(-50%,-100%)";
@@ -760,7 +760,7 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
   }
   function placeStart(){
     var s=heroSize();
-    pos=clampPos(Math.max(70,s.w*0.07),s.h-48);
+    pos=clampPos(Math.max(70,s.w*0.07),s.h-56);
     placed=true;render();
   }
   function popBubble(text){
@@ -795,7 +795,7 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
     var s=heroSize(),tx,ty,tries=0;
     do{
       tx=s.w*(0.08+Math.random()*0.84);
-      ty=s.h*(0.80+Math.random()*0.16);
+      ty=s.h-(44+Math.random()*96);
       tries++;
     }while(Math.hypot(tx-pos.x,ty-pos.y)<140&&tries<8);
     walkTo(tx,ty,true);
