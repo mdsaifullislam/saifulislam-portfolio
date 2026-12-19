@@ -869,7 +869,7 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
   });
   window.addEventListener("resize",function(){
     if(!placed){placeStart();return;}
-    pos=clampPos(pos.x,s.h);render();
+    pos=clampPos(pos.x,heroSize().h);render();
   });
   placeStart();
   scheduleRoam(1600);
