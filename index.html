@@ -143,6 +143,17 @@ header.open .mobile-nav{display:block}
 .tiles-small .tile .in{min-height:92px}
 .tiles-small .word{font-size:1rem}
 /* projects */
+
+.site-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;margin-top:48px;align-items:start}
+.site-grid .proj-stats{grid-template-columns:1fr;gap:0;margin-top:0}
+.site-grid .pstat{padding:16px 0}
+.site-grid .pstat + .pstat{border-left:0;border-top:2px solid var(--line)}
+.site-grid .pstat:first-child{padding-top:2px}
+.site-grid h3{font-family:'Pixelify Sans',monospace;font-weight:700;font-size:1.9rem;line-height:1.15}
+.site-grid .desc{color:var(--muted);font-size:1.05rem;line-height:1.6;margin-top:12px}
+.site-grid .chips{margin-top:18px}
+.site-grid .plink{display:inline-block;margin-top:20px;font-weight:700}
+@media (max-width:1024px){.site-grid{grid-template-columns:1fr;gap:36px}}
 .projects{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:48px}
 .proj{display:block;text-decoration:none}
 .proj-panel{transition:transform .2s ease,filter .2s ease}
@@ -394,7 +405,7 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
     </a>
     <nav class="main" aria-label="main">
       <a href="#stack">stack</a>
-      <a href="#projects">projects</a>
+      <a href="#website">website</a>
       <a href="#work">work</a><a href="#experience">experience</a>
       <a href="#about">about</a>
     </nav>
@@ -405,7 +416,7 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
   </div>
   <nav class="mobile-nav" id="mobile-nav" aria-label="mobile">
     <a href="#stack">stack</a>
-    <a href="#projects">projects</a>
+    <a href="#website">website</a>
     <a href="#work">work</a><a href="#experience">experience</a>
     <a href="#about">about</a>
     <a href="#contact">contact</a>
@@ -474,63 +485,38 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
 </div>
   </section>
 
-  <section id="projects">
+  <section id="website">
     <div class="wrap">
-      <p class="eyebrow reveal">02 · projects</p>
-      <h2 class="px reveal">projects i run</h2>
-
-      <div class="projects">
-        <a class="proj reveal" href="https://github.com/mdsaifullislam/inventory-management" target="_blank" rel="noopener noreferrer" aria-label="Inventory Management System on GitHub">
+      <p class="eyebrow reveal">02 · website</p>
+      <h2 class="px reveal">website i manage</h2>
+      <div class="site-grid">
+        <a class="proj reveal" href="https://potakait.com" target="_blank" rel="noopener noreferrer" aria-label="Potaka IT website">
           <div class="proj-panel frame">
             <div class="in">
               <div class="chrome" aria-hidden="true">
                 <span class="dots"><i></i><i></i><i></i></span>
-                <span class="url">inventory — laravel</span>
+                <span class="url">potakait.com</span>
               </div>
               <div class="scene art-green">
                 <span class="pxsq" style="top:18%;left:12%" aria-hidden="true"></span>
                 <span class="pxsq g" style="top:26%;right:14%" aria-hidden="true"></span>
                 <span class="pxsq" style="bottom:20%;left:20%" aria-hidden="true"></span>
-                <span class="glyph" aria-hidden="true">▦</span>
+                <span class="glyph" aria-hidden="true">potaka</span>
               </div>
             </div>
           </div>
-          <div class="proj-stats">
-            <div class="pstat"><div class="k">stack</div><div class="v">Laravel 13</div><div class="c">+ tailwind + vite</div></div>
-            <div class="pstat"><div class="k">focus</div><div class="v">stock</div><div class="c">warehouses + safety levels</div></div>
-            <div class="pstat"><div class="k">access</div><div class="v">role-based</div><div class="c">admin approvals</div></div>
-          </div>
-          <h3>Inventory Management System</h3>
-          <p class="desc">stock tracking and warehouse organisation with safety-stock approvals, an employee directory, and CSV report export.</p>
-          <div class="chips chips-sm"><span class="chip"><span>laravel 13</span></span><span class="chip"><span>tailwind</span></span><span class="chip"><span>vite</span></span><span class="chip"><span>mysql</span></span></div>
-          <span class="plink">github.com/mdsaifullislam/inventory-management <span class="arrow" aria-hidden="true">↗</span></span>
         </a>
-
-        <a class="proj reveal" style="--d:.1s" href="https://github.com/mdsaifullislam/transiQo" target="_blank" rel="noopener noreferrer" aria-label="transiQo on GitHub">
-          <div class="proj-panel frame">
-            <div class="in">
-              <div class="chrome" aria-hidden="true">
-                <span class="dots"><i></i><i></i><i></i></span>
-                <span class="url">transiqo — mern</span>
-              </div>
-              <div class="scene art-blue">
-                <span class="pxsq g" style="top:20%;left:16%" aria-hidden="true"></span>
-                <span class="pxsq" style="top:30%;right:12%" aria-hidden="true"></span>
-                <span class="pxsq" style="bottom:18%;right:22%" aria-hidden="true"></span>
-                <span class="glyph" aria-hidden="true">tq</span>
-              </div>
-            </div>
-          </div>
+        <div class="reveal" style="--d:.1s">
+          <h3>Potaka IT</h3>
+          <p class="desc">the online store of a computer, laptop and gaming PC shop — i manage the website day to day: product catalogue, pricing, content updates and store operations.</p>
           <div class="proj-stats">
-            <div class="pstat"><div class="k">stack</div><div class="v">MERN</div><div class="c">mongo + express + react</div></div>
-            <div class="pstat"><div class="k">realtime</div><div class="v">Socket.io</div><div class="c">live driver matching</div></div>
-            <div class="pstat"><div class="k">dashboards</div><div class="v">3</div><div class="c">passenger · driver · admin</div></div>
+            <div class="pstat"><div class="k">role</div><div class="v">web development</div><div class="c">executive · full-time</div></div>
+            <div class="pstat"><div class="k">focus</div><div class="v">catalogue + pricing</div><div class="c">products, offers, content</div></div>
+            <div class="pstat"><div class="k">showrooms</div><div class="v">2</div><div class="c">dhaka multiplan + chattogram</div></div>
           </div>
-          <h3>transiQo</h3>
-          <p class="desc">a ride-sharing platform with real-time matching, Leaflet/OSRM routing and fare calculation, and printable PDF receipts.</p>
-          <div class="chips chips-sm"><span class="chip"><span>react</span></span><span class="chip"><span>node</span></span><span class="chip"><span>express</span></span><span class="chip"><span>mongodb</span></span><span class="chip"><span>socket.io</span></span></div>
-          <span class="plink">github.com/mdsaifullislam/transiQo <span class="arrow" aria-hidden="true">↗</span></span>
-        </a>
+          <div class="chips chips-sm"><span class="chip"><span>e-commerce</span></span><span class="chip"><span>product data</span></span><span class="chip"><span>pricing</span></span><span class="chip"><span>operations</span></span></div>
+          <a class="plink" href="https://potakait.com" target="_blank" rel="noopener noreferrer">potakait.com <span class="arrow" aria-hidden="true">↗</span></a>
+        </div>
       </div>
     </div>
   </section>
@@ -702,7 +688,7 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
     <div class="bottom-bar">
       <span class="made">made in dhaka · 2026</span>
       <nav class="bottom-nav" aria-label="footer">
-        <a href="#stack">stack</a><span class="sep" aria-hidden="true">·</span><a href="#projects">projects</a><span class="sep" aria-hidden="true">·</span><a href="#work">work</a><span class="sep" aria-hidden="true">·</span><a href="#experience">experience</a><span class="sep" aria-hidden="true">·</span><a href="#about">about</a>
+        <a href="#stack">stack</a><span class="sep" aria-hidden="true">·</span><a href="#website">website</a><span class="sep" aria-hidden="true">·</span><a href="#work">work</a><span class="sep" aria-hidden="true">·</span><a href="#experience">experience</a><span class="sep" aria-hidden="true">·</span><a href="#about">about</a>
       </nav>
       <a href="#top">back to top ↑</a>
     </div>
@@ -902,7 +888,7 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
     var spy=new IntersectionObserver(function(entries){
       entries.forEach(function(en){if(en.isIntersecting){setActive(en.target.id);}});
     },{rootMargin:"-38% 0px -55% 0px"});
-    ["stack","projects","work","experience","about"].forEach(function(id){
+    ["stack","website","work","experience","about"].forEach(function(id){
       var s=document.getElementById(id);if(s){spy.observe(s);}
     });
   }
