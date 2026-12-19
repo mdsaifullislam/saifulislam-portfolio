@@ -212,16 +212,23 @@ header.open .mobile-nav{display:block}
 .edu-row .when{font-family:'Pixelify Sans',monospace;font-weight:700;color:var(--green);font-size:.95rem}
 @media (max-width:1024px){.xp-grid{grid-template-columns:1fr}}
 
-.about-grid{display:grid;grid-template-columns:55fr 38fr;gap:64px;margin-top:44px;align-items:start}
+.about-grid{display:grid;grid-template-columns:55fr 38fr;gap:64px;margin-top:44px;align-items:stretch}
+
+.paras{display:flex;flex-direction:column}
+.about-facts{margin-top:auto;padding-top:10px}
+.about-facts .fact{display:flex;justify-content:space-between;gap:20px;padding:15px 2px;border-top:2px solid var(--line);font-size:1rem}
+.about-facts .fact:last-child{border-bottom:2px solid var(--line)}
+.about-facts .k{font-family:'Pixelify Sans',monospace;font-weight:700;color:var(--muted)}
+.about-facts .v{font-weight:600;text-align:right}
 .about-grid .paras p{font-size:clamp(1.15rem,1.8vw,1.3rem);line-height:1.55;margin-bottom:24px}
 .about-grid .paras strong{font-weight:700}
 .hl{background:var(--hl);padding:0 5px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
-.panel .in{background:var(--panel);padding:36px}
+.panel .in{background:var(--panel);padding:32px;height:100%}
 .panel h3{font-family:'Pixelify Sans',monospace;font-weight:700;font-size:1.15rem;margin-bottom:16px}
 .now{list-style:none}
 .now li{display:flex;gap:12px;align-items:flex-start;padding:6px 0;font-size:1rem;font-weight:500}
 .now li::before{content:"";flex:0 0 auto;width:11px;height:11px;background:var(--green);margin-top:8px}
-.panel hr{border:0;border-top:2px solid var(--line);margin:28px 0}
+.panel hr{border:0;border-top:2px solid var(--line);margin:22px 0}
 .exp-row{display:flex;justify-content:space-between;gap:18px;padding:8px 0;font-size:.98rem}
 .exp-row b{font-weight:700}
 .exp-row span{color:var(--muted);white-space:nowrap;font-weight:600}
@@ -271,9 +278,9 @@ nav.main a.active::before,.mobile-nav a.active::before{content:"";display:inline
 .proj .chips{margin-top:16px}
 .cat-tag{position:absolute;top:12px;left:12px;z-index:2}
 .cat-tag .in{display:block;background:var(--cream);padding:3px 11px;font-family:'Pixelify Sans',monospace;font-weight:700;font-size:.74rem;color:var(--ink)}
-.portrait{margin-bottom:26px}
+.portrait{margin-bottom:22px}
 .portrait .frame{display:block}
-.portrait img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;clip-path:var(--notch-in)}
+.portrait img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;object-position:center 22%;clip-path:var(--notch-in)}
 .portrait figcaption{font-family:'Pixelify Sans',monospace;font-weight:700;font-size:.85rem;color:var(--muted);margin-top:12px}
 .course{margin-top:14px}
 .bottom-nav{display:flex;gap:10px;align-items:center;font-family:'Pixelify Sans',monospace;font-weight:700;font-size:.88rem}
@@ -653,6 +660,11 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
           <p>i'm saiful, a <strong>full-stack developer</strong> from dhaka and a <strong>BSc CSE</strong> graduate of IUBAT (cgpa 3.27). i started out building websites and never really stopped.</p>
           <p>now i'm <strong>Executive – Web Development at Potaka IT</strong> (sep 2026 – present), building and maintaining web systems, product data and store operations. before that: inventory, ride-sharing and healthcare-travel systems.</p>
           <p>i like&nbsp;<span class="hl">shipping fast</span>, real numbers, linux, and things made with care — plus <strong>2 published research papers</strong>, one with IEEE and one with Springer.</p>
+          <div class="about-facts">
+            <div class="fact"><span class="k">based in</span><span class="v">dhaka, bangladesh</span></div>
+            <div class="fact"><span class="k">currently</span><span class="v">Executive – Web Development, Potaka IT</span></div>
+            <div class="fact"><span class="k">focus</span><span class="v">Laravel + MERN full-stack apps</span></div>
+          </div>
         </div>
         <div class="panel frame reveal" style="--d:.1s">
           <div class="in">
