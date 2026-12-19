@@ -379,7 +379,7 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
     </div>
     <div class="meadow" id="meadow" aria-hidden="true"></div>
     <div class="char" id="char" tabindex="0" role="button" aria-label="saiful character — use arrow keys to move, or click the meadow">
-      <div class="char-bubble frame-sm" id="char-bubble"><div class="in" id="char-bubble-text">hi! i'm saiful</div></div>
+      <div class="char-bubble frame-sm" id="char-bubble"><div class="in" id="char-bubble-text">saiful</div></div>
       <div class="char-bob">
         <svg viewBox="0 0 24 34" aria-hidden="true" focusable="false">
           <g class="arm-l"><rect x="3" y="14" width="3" height="9" fill="#16283A"/><rect x="3" y="23" width="3" height="2" fill="#F2C49B"/></g>
@@ -400,7 +400,6 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
       </div>
       <div class="char-shadow" aria-hidden="true"></div>
     </div>
-    <div class="meadow-hint" id="meadow-hint" aria-hidden="true">i roam around — click the grass and i'll come</div>
     <div class="dither bottom" aria-hidden="true"></div>
   </section>
 
@@ -749,7 +748,7 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
   var bubbleText=document.getElementById("char-bubble-text");
   var hint=document.getElementById("meadow-hint");
   var pos={x:0,y:0}, placed=false, rafId=null, arrivals=0, roamTimer=null, holdUntil=0;
-  var lines=["hi! i'm saiful","let's build something","laravel + mern, that's me","click the grass, i'll come"];
+  var lines=["saiful"];
   function heroSize(){return{w:hero.clientWidth,h:hero.clientHeight};}
   function clampPos(x,y){
     var s=heroSize();
