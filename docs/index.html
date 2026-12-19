@@ -792,7 +792,7 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
   function heroSize(){return{w:hero.clientWidth,h:hero.clientHeight};}
   function clampPos(x,y){
     var s=heroSize();
-    return{x:Math.max(46,Math.min(s.w-46,x)),y:Math.max(s.h-150,Math.min(s.h-36,y))};
+    return{x:Math.max(46,Math.min(s.w-46,x)),y:s.h-48};
   }
   function render(){
     charEl.style.transform="translate("+pos.x+"px,"+pos.y+"px) translate(-50%,-100%)";
@@ -800,7 +800,7 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
   }
   function placeStart(){
     var s=heroSize();
-    pos=clampPos(Math.max(70,s.w*0.07),s.h-56);
+    pos=clampPos(Math.max(70,s.w*0.07),s.h-48);
     placed=true;render();
   }
   function popBubble(text){
@@ -835,7 +835,7 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
     var s=heroSize(),tx,ty,tries=0;
     do{
       tx=s.w*(0.08+Math.random()*0.84);
-      ty=s.h-(44+Math.random()*96);
+      ty=s.h-48;
       tries++;
     }while(Math.hypot(tx-pos.x,ty-pos.y)<140&&tries<8);
     walkTo(tx,ty,true);
