@@ -354,6 +354,11 @@ nav.main a.active::before,.mobile-nav a.active::before{content:"";display:inline
   .stat .n{font-size:2rem}
   .char{width:56px;height:79px}
 }
+@media (max-width:640px){
+  .hero{background-position:68% 50%}
+  .footer-scene{background-position:32% 50%}
+  .tiles-big .tile:nth-child(5){grid-column:span 2}
+}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{transition:none!important;animation:none!important}
@@ -647,7 +652,7 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
         <div class="paras reveal">
           <p>i'm saiful, a <strong>full-stack developer</strong> from dhaka and a <strong>BSc CSE</strong> graduate of IUBAT (cgpa 3.27). i started out building websites and never really stopped.</p>
           <p>now i'm <strong>Executive – Web Development at Potaka IT</strong> (sep 2026 – present), building and maintaining web systems, product data and store operations. before that: inventory, ride-sharing and healthcare-travel systems.</p>
-          <p>i like <span class="hl">shipping fast</span>, real numbers, linux, and things made with care — plus <strong>2 published research papers</strong>, one with IEEE and one with Springer.</p>
+          <p>i like&nbsp;<span class="hl">shipping fast</span>, real numbers, linux, and things made with care — plus <strong>2 published research papers</strong>, one with IEEE and one with Springer.</p>
         </div>
         <div class="panel frame reveal" style="--d:.1s">
           <div class="in">
