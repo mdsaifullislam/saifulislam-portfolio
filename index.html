@@ -98,7 +98,8 @@ header.open .mobile-nav{display:block}
 .char{position:absolute;left:0;top:0;z-index:4;width:84px;height:118px;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .char:focus-visible{outline:3px solid var(--green);outline-offset:4px}
 .char-shadow{position:absolute;left:50%;bottom:-5px;width:52px;height:11px;transform:translateX(-50%);background:rgba(23,32,42,.28);border-radius:50%}
-.char-bob{width:100%;height:100%}
+.char-bob{width:100%;height:100%;animation:idleBob 2.4s steps(2,end) infinite}
+@keyframes idleBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
 .char.walking .char-bob{animation:bob .34s steps(2,end) infinite}
 @keyframes bob{0%{transform:translateY(0) rotate(-1.2deg)}50%{transform:translateY(-6px) rotate(1.2deg)}100%{transform:translateY(0) rotate(-1.2deg)}}
 .char.hop .char-bob{animation:hop .55s steps(6,end)}
@@ -360,7 +361,7 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
       </div>
       <div class="char-shadow" aria-hidden="true"></div>
     </div>
-    <div class="meadow-hint" id="meadow-hint" aria-hidden="true">click the grass — i'll walk there</div>
+    <div class="meadow-hint" id="meadow-hint" aria-hidden="true">i roam around — click the grass and i'll come</div>
     <div class="dither bottom" aria-hidden="true"></div>
   </section>
 
@@ -687,7 +688,7 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
   var bubble=document.getElementById("char-bubble");
   var bubbleText=document.getElementById("char-bubble-text");
   var hint=document.getElementById("meadow-hint");
-  var pos={x:0,y:0}, placed=false, rafId=null, arrivals=0;
+  var pos={x:0,y:0}, placed=false, rafId=null, arrivals=0, roamTimer=null, holdUntil=0;
   var lines=["hi! i'm saiful","let's build something"];
   function heroSize(){return{w:hero.clientWidth,h:hero.clientHeight};}
   function clampPos(x,y){
@@ -707,19 +708,47 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
     if(text){bubbleText.textContent=text;}
     bubble.classList.remove("pop");void bubble.offsetWidth;bubble.classList.add("pop");
   }
-  function arrive(){
+  function arrive(auto){
     charEl.classList.remove("walking");
     charEl.style.setProperty("--face","1");
     arrivals++;
     popBubble(lines[arrivals%lines.length]);
+    if(auto&&arrivals%3===0){
+      charEl.classList.add("waving");
+      setTimeout(function(){charEl.classList.remove("waving");},900);
+    }
+    scheduleRoam(1800+Math.random()*2600);
   }
-  function walkTo(tx,ty){
+  function heroVisible(){
+    var r=hero.getBoundingClientRect();
+    return r.bottom>80&&r.top<window.innerHeight-80;
+  }
+  function scheduleRoam(delay){
+    if(reduced){return;}
+    if(roamTimer){clearTimeout(roamTimer);}
+    roamTimer=setTimeout(roam,delay);
+  }
+  function roam(){
+    roamTimer=null;
+    if(reduced||rafId||document.hidden||!heroVisible()){scheduleRoam(2500);return;}
+    var wait=holdUntil-Date.now();
+    if(wait>0){scheduleRoam(wait+400);return;}
+    var s=heroSize(),tx,ty,tries=0;
+    do{
+      tx=s.w*(0.08+Math.random()*0.84);
+      ty=s.h*(0.70+Math.random()*0.26);
+      tries++;
+    }while(Math.hypot(tx-pos.x,ty-pos.y)<140&&tries<8);
+    walkTo(tx,ty,true);
+  }
+  function walkTo(tx,ty,auto){
     var target=clampPos(tx,ty);
-    if(hint){hint.classList.add("gone");}
+    if(!auto){holdUntil=Date.now()+6000;if(roamTimer){clearTimeout(roamTimer);roamTimer=null;}}
+    if(hint&&!auto){hint.classList.add("gone");}
     if(rafId){cancelAnimationFrame(rafId);rafId=null;}
     var dx=target.x-pos.x, dy=target.y-pos.y;
     var dist=Math.hypot(dx,dy);
-    if(reduced||dist<4){pos=target;render();arrive();return;}
+    if(reduced||dist<4){pos=target;render();arrive(auto);return;}
     charEl.style.setProperty("--face",dx<0?"-1":"1");
     charEl.classList.add("walking");
     var startX=pos.x,startY=pos.y,startT=null;
@@ -729,7 +758,7 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
       var k=Math.min(1,(t-startT)/duration);
       pos.x=startX+dx*k;pos.y=startY+dy*k;render();
       if(k<1){rafId=requestAnimationFrame(step);}
-      else{rafId=null;pos=target;render();arrive();}
+      else{rafId=null;pos=target;render();arrive(auto);}
     }
     rafId=requestAnimationFrame(step);
   }
@@ -741,6 +770,7 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
     e.stopPropagation();
     if(hint){hint.classList.add("gone");}
     charEl.classList.remove("hop","waving");void charEl.offsetWidth;
+    holdUntil=Date.now()+6000;scheduleRoam(6600);
     charEl.classList.add("hop","waving");
     popBubble(lines[arrivals%lines.length]);
     setTimeout(function(){charEl.classList.remove("hop","waving");},650);
@@ -763,6 +793,7 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
     pos=clampPos(pos.x,pos.y);render();
   });
   placeStart();
+  scheduleRoam(1600);
 
   /* copy email */
   var copyBtn=document.getElementById("copy-email");
