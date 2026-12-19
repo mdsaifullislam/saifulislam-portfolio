@@ -13,11 +13,13 @@
 <meta property="og:description" content="dhaka, bangladesh. i build full-stack web apps with Laravel and the MERN stack.">
 <meta property="og:url" content="https://mdsaifullislam.github.io/saifulislam-portfolio/">
 <meta property="og:image" content="https://mdsaifullislam.github.io/saifulislam-portfolio/images/valley-day.webp">
+<meta property="og:image:alt" content="pixel-art valley with cliffs, a waterfall and a green meadow — saiful's portfolio hero">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="saiful islam · full stack web developer">
 <meta name="twitter:description" content="dhaka, bangladesh. i build full-stack web apps with Laravel and the MERN stack.">
 <meta name="twitter:image" content="https://mdsaifullislam.github.io/saifulislam-portfolio/images/valley-day.webp">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%236E9B12'/%3E%3Cpath d='M11 4H6v3h4v2H6v3h5' stroke='%23F6F1DE' stroke-width='2' fill='none'/%3E%3C/svg%3E">
+<link rel="preload" as="image" href="images/valley-day.webp" type="image/webp" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Pixelify+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -39,7 +41,8 @@ body{background:var(--cream);color:var(--ink);font-family:Inter,-apple-system,"S
 a{color:inherit}
 :focus-visible{outline:3px solid var(--green);outline-offset:3px}
 .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
-section{padding:120px 0}
+section{padding:110px 0}
+#stack{padding-top:64px}
 .px{font-family:'Pixelify Sans',monospace;font-weight:700;line-height:1.1}
 h2.px{font-size:clamp(2.5rem,5.2vw,4.3rem);letter-spacing:.005em;line-height:1.08}
 .arrow{color:var(--green);font-weight:700}
@@ -143,7 +146,7 @@ header.open .mobile-nav{display:block}
 .projects{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:48px}
 .proj{display:block;text-decoration:none}
 .proj-panel{transition:transform .2s ease,filter .2s ease}
-.proj:hover .proj-panel{transform:translateY(-3px);filter:drop-shadow(5px 5px 0 rgba(23,32,42,.85))}
+.proj:hover .proj-panel,.proj:focus-visible .proj-panel{transform:translateY(-3px);filter:drop-shadow(5px 5px 0 rgba(23,32,42,.85))}
 .proj-panel .in{background:var(--card);overflow:hidden}
 .chrome{height:36px;background:var(--ink);color:var(--cream);display:flex;align-items:center;padding:0 14px;position:relative}
 .chrome .dots{display:flex;gap:6px}
@@ -175,7 +178,7 @@ header.open .mobile-nav{display:block}
 .work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:64px 40px;margin-top:52px}
 .work-item{display:block;text-decoration:none}
 .work-panel{transition:transform .2s ease,filter .2s ease}
-.work-item:hover .work-panel{transform:translateY(-3px);filter:drop-shadow(5px 5px 0 rgba(23,32,42,.85))}
+.work-item:hover .work-panel,.work-item:focus-visible .work-panel{transform:translateY(-3px);filter:drop-shadow(5px 5px 0 rgba(23,32,42,.85))}
 .work-panel .in{overflow:hidden;background:var(--card)}
 .work-panel .scene{aspect-ratio:1.46/1}
 .work-panel .glyph{font-size:clamp(3rem,5vw,4.2rem)}
@@ -247,6 +250,42 @@ footer{position:relative}
 .bottom-bar .made{color:var(--muted);font-weight:600}
 .bottom-bar a{font-weight:700;text-decoration:none}
 .bottom-bar a:hover{text-decoration:underline;text-underline-offset:4px}
+
+/* eyebrows + stats strip */
+.eyebrow{font-family:'Pixelify Sans',monospace;font-weight:700;font-size:.95rem;color:var(--green);letter-spacing:.04em;margin-bottom:14px}
+.stats-strip{display:grid;grid-template-columns:repeat(4,1fr);margin-bottom:84px}
+.stat{padding:4px 26px}
+.stat:first-child{padding-left:0}
+.stat + .stat{border-left:2px solid var(--line)}
+.stat .n{font-family:'Pixelify Sans',monospace;font-weight:700;font-size:clamp(2.2rem,4.5vw,3.4rem);line-height:1.05}
+.stat:first-child .n{color:var(--green)}
+.stat .l{color:var(--muted);font-size:.95rem;font-weight:600;margin-top:6px;line-height:1.4}
+/* scrollspy + header shadow */
+header{transition:transform .35s ease,opacity .35s ease,filter .3s ease}
+header.scrolled{filter:drop-shadow(5px 5px 0 rgba(23,32,42,.28))}
+nav.main a.active,.mobile-nav a.active{color:var(--green)}
+nav.main a.active::before,.mobile-nav a.active::before{content:"";display:inline-block;width:8px;height:8px;background:var(--green);margin-right:8px;vertical-align:2px}
+/* small chips, category tags, portrait, footer nav */
+.chips-sm{gap:7px}
+.chips-sm .chip span{padding:3px 10px;font-size:.78rem}
+.proj .chips{margin-top:16px}
+.cat-tag{position:absolute;top:12px;left:12px;z-index:2}
+.cat-tag .in{display:block;background:var(--cream);padding:3px 11px;font-family:'Pixelify Sans',monospace;font-weight:700;font-size:.74rem;color:var(--ink)}
+.portrait{margin-bottom:26px}
+.portrait .frame{display:block}
+.portrait img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;clip-path:var(--notch-in)}
+.portrait figcaption{font-family:'Pixelify Sans',monospace;font-weight:700;font-size:.85rem;color:var(--muted);margin-top:12px}
+.course{margin-top:14px}
+.bottom-nav{display:flex;gap:10px;align-items:center;font-family:'Pixelify Sans',monospace;font-weight:700;font-size:.88rem}
+.bottom-nav a{font-weight:700}
+.bottom-nav .sep{color:var(--green)}
+@media (max-width:1024px){.bottom-nav{display:none}}
+@media (max-width:640px){
+  .stats-strip{grid-template-columns:1fr 1fr;gap:30px 0;margin-bottom:64px}
+  .stat{padding:2px 18px}
+  .stat:nth-child(odd){padding-left:0;border-left:0}
+  .stat:nth-child(even){border-left:2px solid var(--line)}
+}
 /* reveal */
 .reveal{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s ease;transition-delay:var(--d,0s)}
 .reveal.in{opacity:1;transform:none}
@@ -303,7 +342,7 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
 <header id="site-header" class="frame">
   <div class="in bar">
     <a class="brand" href="#top" aria-label="saiful — back to top">
-      <img src="images/port.webp" alt="" width="28" height="28">
+      <img src="images/port.webp" alt="portrait of md saiful islam" width="34" height="34">
       <span>saiful</span>
     </a>
     <nav class="main" aria-label="main">
@@ -367,6 +406,13 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
 
   <section id="stack">
     <div class="wrap">
+      <div class="stats-strip reveal" aria-label="quick numbers">
+        <div class="stat"><div class="n">3</div><div class="l">full-stack projects</div></div>
+        <div class="stat"><div class="n">2</div><div class="l">published papers</div></div>
+        <div class="stat"><div class="n">2</div><div class="l">core stacks (laravel + mern)</div></div>
+        <div class="stat"><div class="n">3.27</div><div class="l">bsc cgpa</div></div>
+      </div>
+      <p class="eyebrow reveal">01 · stack</p>
       <h2 class="px reveal">stack i build with</h2>
 
       <div class="label-bar dark frame reveal">
@@ -400,8 +446,9 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
     </div>
   </section>
 
-  <section id="projects" style="padding-top:0">
+  <section id="projects">
     <div class="wrap">
+      <p class="eyebrow reveal">02 · projects</p>
       <h2 class="px reveal">projects i run</h2>
 
       <div class="projects">
@@ -427,6 +474,7 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
           </div>
           <h3>Inventory Management System</h3>
           <p class="desc">stock tracking and warehouse organisation with safety-stock approvals, an employee directory, and CSV report export.</p>
+          <div class="chips chips-sm"><span class="chip"><span>laravel 13</span></span><span class="chip"><span>tailwind</span></span><span class="chip"><span>vite</span></span><span class="chip"><span>mysql</span></span></div>
           <span class="plink">github.com/mdsaifullislam/inventory-management <span class="arrow" aria-hidden="true">↗</span></span>
         </a>
 
@@ -452,14 +500,16 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
           </div>
           <h3>transiQo</h3>
           <p class="desc">a ride-sharing platform with real-time matching, Leaflet/OSRM routing and fare calculation, and printable PDF receipts.</p>
+          <div class="chips chips-sm"><span class="chip"><span>react</span></span><span class="chip"><span>node</span></span><span class="chip"><span>express</span></span><span class="chip"><span>mongodb</span></span><span class="chip"><span>socket.io</span></span></div>
           <span class="plink">github.com/mdsaifullislam/transiQo <span class="arrow" aria-hidden="true">↗</span></span>
         </a>
       </div>
     </div>
   </section>
 
-  <section id="work" style="padding-top:0">
+  <section id="work">
     <div class="wrap">
+      <p class="eyebrow reveal">03 · work</p>
       <div class="work-head">
         <h2 class="px reveal">more work.<br>a few favorites.</h2>
         <p class="reveal">systems, research and experiments — built with Laravel, the MERN stack and a lot of linux.</p>
@@ -468,7 +518,7 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
       <div class="work-grid">
         <a class="work-item reveal" href="https://github.com/mdsaifullislam/medtour" target="_blank" rel="noopener noreferrer" aria-label="MedTour Services on GitHub">
           <div class="work-panel frame"><div class="in">
-            <div class="scene art-peach"><div class="laptop"><span class="glyph" aria-hidden="true">✚</span></div></div>
+            <div class="scene art-peach"><span class="cat-tag frame-sm"><span class="in">web app</span></span><div class="laptop"><span class="glyph" aria-hidden="true">✚</span></div></div>
           </div></div>
           <div class="work-title"><h3>MedTour Services</h3><span class="go-chip" aria-hidden="true">↗</span></div>
           <p class="work-meta">healthcare travel · php + mysql · github ↗</p>
@@ -476,7 +526,7 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
 
         <a class="work-item reveal" style="--d:.07s" href="https://github.com/mdsaifullislam/inventory-management" target="_blank" rel="noopener noreferrer" aria-label="Inventory Management System on GitHub">
           <div class="work-panel frame"><div class="in">
-            <div class="scene art-green"><div class="laptop"><span class="glyph" aria-hidden="true">▦</span></div></div>
+            <div class="scene art-green"><span class="cat-tag frame-sm"><span class="in">web app</span></span><div class="laptop"><span class="glyph" aria-hidden="true">▦</span></div></div>
           </div></div>
           <div class="work-title"><h3>Inventory Management System</h3><span class="go-chip" aria-hidden="true">↗</span></div>
           <p class="work-meta">stock + warehouses · Laravel 13 · github ↗</p>
@@ -484,7 +534,7 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
 
         <a class="work-item reveal" style="--d:.14s" href="https://github.com/mdsaifullislam/transiQo" target="_blank" rel="noopener noreferrer" aria-label="transiQo on GitHub">
           <div class="work-panel frame"><div class="in">
-            <div class="scene art-blue"><div class="laptop"><span class="glyph" aria-hidden="true">tq</span></div></div>
+            <div class="scene art-blue"><span class="cat-tag frame-sm"><span class="in">web app</span></span><div class="laptop"><span class="glyph" aria-hidden="true">tq</span></div></div>
           </div></div>
           <div class="work-title"><h3>transiQo</h3><span class="go-chip" aria-hidden="true">↗</span></div>
           <p class="work-meta">ride-sharing · MERN + Socket.io · github ↗</p>
@@ -492,7 +542,7 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
 
         <a class="work-item reveal" href="https://ieeexplore.ieee.org/document/11429412" target="_blank" rel="noopener noreferrer" aria-label="Lung Cancer Classification paper on IEEE">
           <div class="work-panel frame"><div class="in">
-            <div class="scene art-lilac"><div class="laptop"><span class="glyph" aria-hidden="true">ai</span></div></div>
+            <div class="scene art-lilac"><span class="cat-tag frame-sm"><span class="in">research</span></span><div class="laptop"><span class="glyph" aria-hidden="true">ai</span></div></div>
           </div></div>
           <div class="work-title"><h3>Lung Cancer Classification</h3><span class="go-chip" aria-hidden="true">↗</span></div>
           <p class="work-meta">explainable hybrid transformer · IEEE ↗</p>
@@ -500,7 +550,7 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
 
         <a class="work-item reveal" style="--d:.07s" href="https://link.springer.com/chapter/10.1007/978-3-032-11355-9_17" target="_blank" rel="noopener noreferrer" aria-label="Tomato Leaf Disease Detection chapter on Springer">
           <div class="work-panel frame"><div class="in">
-            <div class="scene art-mint"><div class="laptop"><span class="glyph" aria-hidden="true">ml</span></div></div>
+            <div class="scene art-mint"><span class="cat-tag frame-sm"><span class="in">research</span></span><div class="laptop"><span class="glyph" aria-hidden="true">ml</span></div></div>
           </div></div>
           <div class="work-title"><h3>Tomato Leaf Disease Detection</h3><span class="go-chip" aria-hidden="true">↗</span></div>
           <p class="work-meta">YOLOv9 early detection · Springer ↗</p>
@@ -508,7 +558,7 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
 
         <a class="work-item reveal" style="--d:.14s" href="https://github.com/mdsaifullislam/saifulislam-portfolio" target="_blank" rel="noopener noreferrer" aria-label="This portfolio on GitHub">
           <div class="work-panel frame"><div class="in">
-            <div class="scene art-yellow"><div class="laptop"><span class="glyph" aria-hidden="true">s.</span></div></div>
+            <div class="scene art-yellow"><span class="cat-tag frame-sm"><span class="in">this site</span></span><div class="laptop"><span class="glyph" aria-hidden="true">s.</span></div></div>
           </div></div>
           <div class="work-title"><h3>Portfolio</h3><span class="go-chip" aria-hidden="true">↗</span></div>
           <p class="work-meta">this very site · pixel world · github ↗</p>
@@ -518,8 +568,9 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
   </section>
 
 
-  <section id="experience" style="padding-top:0">
+  <section id="experience">
     <div class="wrap">
+      <p class="eyebrow reveal">04 · experience</p>
       <h2 class="px reveal">experience</h2>
       <div class="xp-grid">
         <article class="xp-card frame reveal">
@@ -546,7 +597,7 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
         </article>
         <div class="edu reveal" style="--d:.1s">
           <h3>education</h3>
-          <div class="edu-row"><span class="when">may 2022 – june 2026</span><b>BSc in Computer Science and Engineering · cgpa 3.27</b><span>International University of Business Agriculture and Technology (IUBAT)</span></div>
+          <div class="edu-row"><span class="when">may 2022 – june 2026</span><b>BSc in Computer Science and Engineering · cgpa 3.27</b><span>International University of Business Agriculture and Technology (IUBAT)</span><div class="chips chips-sm course"><span class="chip"><span>data structures</span></span><span class="chip"><span>databases</span></span><span class="chip"><span>software engineering</span></span><span class="chip"><span>operating systems</span></span><span class="chip"><span>networks</span></span><span class="chip"><span>machine learning</span></span></div></div>
           <div class="edu-row"><span class="when">2020</span><b>Higher Secondary Certificate (HSC) · gpa 5.00</b><span>Govt. Rajendra College</span></div>
           <div class="edu-row"><span class="when">2018</span><b>Secondary School Certificate (SSC) · gpa 5.00</b><span>Komorpur Abdul Aziz Institution</span></div>
         </div>
@@ -554,8 +605,9 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
     </div>
   </section>
 
-  <section id="about" style="padding-top:0">
+  <section id="about">
     <div class="wrap">
+      <p class="eyebrow reveal">05 · about</p>
       <h2 class="px reveal">a bit about me</h2>
       <div class="about-grid">
         <div class="paras reveal">
@@ -565,6 +617,10 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
         </div>
         <div class="panel frame reveal" style="--d:.1s">
           <div class="in">
+            <figure class="portrait">
+              <span class="frame"><img src="images/port.webp" alt="portrait of md saiful islam" width="640" height="480" loading="lazy" decoding="async"></span>
+              <figcaption>md saiful islam · dhaka</figcaption>
+            </figure>
             <h3>right now</h3>
             <ul class="now">
               <li>building web systems at Potaka IT</li>
@@ -612,6 +668,9 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
   <div class="wrap">
     <div class="bottom-bar">
       <span class="made">made in dhaka · 2026</span>
+      <nav class="bottom-nav" aria-label="footer">
+        <a href="#stack">stack</a><span class="sep" aria-hidden="true">·</span><a href="#projects">projects</a><span class="sep" aria-hidden="true">·</span><a href="#work">work</a><span class="sep" aria-hidden="true">·</span><a href="#experience">experience</a><span class="sep" aria-hidden="true">·</span><a href="#about">about</a>
+      </nav>
       <a href="#top">back to top ↑</a>
     </div>
   </div>
@@ -654,6 +713,7 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
   var lastY=window.scrollY;
   window.addEventListener("scroll",function(){
     var y=window.scrollY;
+    header.classList.toggle("scrolled",y>60);
     if(y>140&&y>lastY+4){header.classList.add("hide");}
     else if(y<lastY-4||y<=140){header.classList.remove("hide");}
     lastY=y;
@@ -689,7 +749,7 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
   var bubbleText=document.getElementById("char-bubble-text");
   var hint=document.getElementById("meadow-hint");
   var pos={x:0,y:0}, placed=false, rafId=null, arrivals=0, roamTimer=null, holdUntil=0;
-  var lines=["hi! i'm saiful","let's build something"];
+  var lines=["hi! i'm saiful","let's build something","laravel + mern, that's me","click the grass, i'll come"];
   function heroSize(){return{w:hero.clientWidth,h:hero.clientHeight};}
   function clampPos(x,y){
     var s=heroSize();
@@ -794,6 +854,25 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
   });
   placeStart();
   scheduleRoam(1600);
+
+
+  /* scrollspy */
+  var spyLinks=document.querySelectorAll('nav.main a[href^="#"],.mobile-nav a[href^="#"]');
+  function setActive(id){
+    spyLinks.forEach(function(a){
+      var on=a.getAttribute("href")==="#"+id;
+      a.classList.toggle("active",on);
+      if(on){a.setAttribute("aria-current","true");}else{a.removeAttribute("aria-current");}
+    });
+  }
+  if("IntersectionObserver" in window){
+    var spy=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){if(en.isIntersecting){setActive(en.target.id);}});
+    },{rootMargin:"-38% 0px -55% 0px"});
+    ["stack","projects","work","experience","about"].forEach(function(id){
+      var s=document.getElementById(id);if(s){spy.observe(s);}
+    });
+  }
 
   /* copy email */
   var copyBtn=document.getElementById("copy-email");
