@@ -186,6 +186,28 @@ header.open .mobile-nav{display:block}
 .work-item:hover .go-chip,.work-item:focus-visible .go-chip{opacity:1;transform:none}
 .work-meta{color:var(--muted);font-size:.94rem;margin-top:7px}
 /* about */
+
+/* experience */
+.xp-grid{display:grid;grid-template-columns:1.55fr 1fr;gap:40px;margin-top:48px;align-items:start}
+.xp-card .in{background:var(--card);padding:38px}
+.xp-head{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:flex-start}
+.xp-role{font-family:'Pixelify Sans',monospace;font-weight:700;font-size:1.9rem;line-height:1.15}
+.xp-org{font-weight:700;font-size:1.05rem;margin-top:8px}
+.xp-org .arrow{margin-left:2px}
+.xp-meta{color:var(--muted);font-size:.95rem;margin-top:4px}
+.xp-when{font-family:'Pixelify Sans',monospace;font-weight:700;font-size:1rem;background:var(--panel);padding:8px 14px;white-space:nowrap}
+.xp-duties{list-style:none;margin-top:26px;display:grid;gap:13px;font-size:1.02rem;line-height:1.55}
+.xp-duties li{padding-left:26px;position:relative}
+.xp-duties li::before{content:"";position:absolute;left:2px;top:9px;width:9px;height:9px;background:var(--green)}
+.xp-card .chips{margin-top:28px}
+.edu h3{font-family:'Pixelify Sans',monospace;font-weight:700;font-size:1.35rem;margin-bottom:8px}
+.edu-row{padding:20px 2px;border-bottom:2px solid var(--line)}
+.edu-row:first-of-type{border-top:2px solid var(--line);margin-top:14px}
+.edu-row b{display:block;font-size:1.05rem;line-height:1.4}
+.edu-row span{color:var(--muted);font-size:.95rem}
+.edu-row .when{font-family:'Pixelify Sans',monospace;font-weight:700;color:var(--green);font-size:.95rem}
+@media (max-width:1024px){.xp-grid{grid-template-columns:1fr}}
+
 .about-grid{display:grid;grid-template-columns:55fr 38fr;gap:64px;margin-top:44px;align-items:start}
 .about-grid .paras p{font-size:clamp(1.15rem,1.8vw,1.3rem);line-height:1.55;margin-bottom:24px}
 .about-grid .paras strong{font-weight:700}
@@ -286,7 +308,7 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
     <nav class="main" aria-label="main">
       <a href="#stack">stack</a>
       <a href="#projects">projects</a>
-      <a href="#work">work</a>
+      <a href="#work">work</a><a href="#experience">experience</a>
       <a href="#about">about</a>
     </nav>
     <a class="btn btn-green frame-sm say-hi" href="mailto:mdsaifulislam22203@gmail.com"><span class="in">say hi →</span></a>
@@ -297,7 +319,7 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
   <nav class="mobile-nav" id="mobile-nav" aria-label="mobile">
     <a href="#stack">stack</a>
     <a href="#projects">projects</a>
-    <a href="#work">work</a>
+    <a href="#work">work</a><a href="#experience">experience</a>
     <a href="#about">about</a>
     <a href="#contact">contact</a>
     <a href="mailto:mdsaifulislam22203@gmail.com">say hi →</a>
@@ -494,6 +516,43 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
     </div>
   </section>
 
+
+  <section id="experience" style="padding-top:0">
+    <div class="wrap">
+      <h2 class="px reveal">experience</h2>
+      <div class="xp-grid">
+        <article class="xp-card frame reveal">
+          <div class="in">
+            <div class="xp-head">
+              <div>
+                <h3 class="xp-role">Executive – Web Development</h3>
+                <p class="xp-org">Potaka IT <span class="arrow">↗</span></p>
+                <p class="xp-meta">full-time · dhaka, bangladesh · on-site</p>
+              </div>
+              <span class="xp-when frame-sm"><span class="in" style="background:var(--panel);padding:2px 4px">sep 2026 – present</span></span>
+            </div>
+            <ul class="xp-duties">
+              <li>manage and maintain company software systems and web-based platforms</li>
+              <li>manage and update product information, pricing, and catalogue data</li>
+              <li>support website operations, content updates, and day-to-day technical requirements</li>
+              <li>work with web technologies and databases to improve system functionality and reliability</li>
+              <li>assist with troubleshooting and technical problem-solving across business operations</li>
+            </ul>
+            <div class="chips">
+              <span class="chip"><span>web development</span></span><span class="chip"><span>react</span></span><span class="chip"><span>next.js</span></span><span class="chip"><span>php</span></span><span class="chip"><span>databases</span></span>
+            </div>
+          </div>
+        </article>
+        <div class="edu reveal" style="--d:.1s">
+          <h3>education</h3>
+          <div class="edu-row"><span class="when">may 2022 – june 2026</span><b>BSc in Computer Science and Engineering · cgpa 3.27</b><span>International University of Business Agriculture and Technology (IUBAT)</span></div>
+          <div class="edu-row"><span class="when">2020</span><b>Higher Secondary Certificate (HSC) · gpa 5.00</b><span>Govt. Rajendra College</span></div>
+          <div class="edu-row"><span class="when">2018</span><b>Secondary School Certificate (SSC) · gpa 5.00</b><span>Komorpur Abdul Aziz Institution</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section id="about" style="padding-top:0">
     <div class="wrap">
       <h2 class="px reveal">a bit about me</h2>
@@ -511,12 +570,6 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
               <li>shipping Laravel + React projects</li>
               <li>open to software engineering opportunities</li>
             </ul>
-            <hr>
-            <h3>experience &amp; education</h3>
-            <div class="exp-row"><b>Potaka IT — Executive, Web Development</b><span>2026 – present</span></div>
-            <div class="exp-row"><b>IUBAT — BSc in CSE, cgpa 3.27</b><span>2022 – 2026</span></div>
-            <div class="exp-row"><b>Govt. Rajendra College — HSC, gpa 5.00</b><span>2020</span></div>
-            <div class="exp-row"><b>Komorpur Abdul Aziz Institution — SSC, gpa 5.00</b><span>2018</span></div>
             <hr>
             <h3>what i use</h3>
             <div class="chips">
