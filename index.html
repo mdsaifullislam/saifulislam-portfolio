@@ -144,6 +144,14 @@ header.open .mobile-nav{display:block}
 .tiles-small .word{font-size:1rem}
 /* projects */
 
+
+.papers{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:48px}
+.paper{display:block;text-decoration:none}
+.paper .venue{display:inline-block;font-family:'Pixelify Sans',monospace;font-weight:700;font-size:.85rem;background:var(--panel);padding:5px 12px;margin-top:20px}
+.paper h3{font-family:'Pixelify Sans',monospace;font-weight:700;font-size:1.6rem;line-height:1.2;margin-top:14px}
+.paper .desc{color:var(--muted);font-size:1.02rem;line-height:1.6;margin-top:10px}
+.paper .plink{display:inline-block;margin-top:16px;font-weight:700}
+@media (max-width:1024px){.papers{grid-template-columns:1fr;gap:48px}}
 .site-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;margin-top:48px;align-items:start}
 .site-grid .proj-stats{grid-template-columns:1fr;gap:0;margin-top:0}
 .site-grid .pstat{padding:16px 0}
@@ -406,7 +414,7 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
     <nav class="main" aria-label="main">
       <a href="#stack">stack</a>
       <a href="#website">website</a>
-      <a href="#work">work</a><a href="#experience">experience</a>
+      <a href="#work">work</a><a href="#papers">papers</a><a href="#experience">experience</a>
       <a href="#about">about</a>
     </nav>
     <a class="btn btn-green frame-sm say-hi" href="mailto:mdsaifulislam22203@gmail.com"><span class="in">say hi →</span></a>
@@ -417,7 +425,7 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
   <nav class="mobile-nav" id="mobile-nav" aria-label="mobile">
     <a href="#stack">stack</a>
     <a href="#website">website</a>
-    <a href="#work">work</a><a href="#experience">experience</a>
+    <a href="#work">work</a><a href="#papers">papers</a><a href="#experience">experience</a>
     <a href="#about">about</a>
     <a href="#contact">contact</a>
     <a href="mailto:mdsaifulislam22203@gmail.com">say hi →</a>
@@ -554,21 +562,6 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
           <p class="work-meta">ride-sharing · MERN + Socket.io · github ↗</p>
         </a>
 
-        <a class="work-item reveal" href="https://ieeexplore.ieee.org/document/11429412" target="_blank" rel="noopener noreferrer" aria-label="Lung Cancer Classification paper on IEEE">
-          <div class="work-panel frame"><div class="in">
-            <div class="scene art-lilac"><span class="cat-tag frame-sm"><span class="in">research</span></span><div class="laptop"><span class="glyph" aria-hidden="true">ai</span></div></div>
-          </div></div>
-          <div class="work-title"><h3>Lung Cancer Classification</h3><span class="go-chip" aria-hidden="true">↗</span></div>
-          <p class="work-meta">explainable hybrid transformer · IEEE ↗</p>
-        </a>
-
-        <a class="work-item reveal" style="--d:.07s" href="https://link.springer.com/chapter/10.1007/978-3-032-11355-9_17" target="_blank" rel="noopener noreferrer" aria-label="Tomato Leaf Disease Detection chapter on Springer">
-          <div class="work-panel frame"><div class="in">
-            <div class="scene art-mint"><span class="cat-tag frame-sm"><span class="in">research</span></span><div class="laptop"><span class="glyph" aria-hidden="true">ml</span></div></div>
-          </div></div>
-          <div class="work-title"><h3>Tomato Leaf Disease Detection</h3><span class="go-chip" aria-hidden="true">↗</span></div>
-          <p class="work-meta">YOLOv9 early detection · Springer ↗</p>
-        </a>
 
         <a class="work-item reveal" style="--d:.14s" href="https://github.com/mdsaifullislam/saifulislam-portfolio" target="_blank" rel="noopener noreferrer" aria-label="This portfolio on GitHub">
           <div class="work-panel frame"><div class="in">
@@ -582,9 +575,36 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
   </section>
 
 
+  <section id="papers">
+    <div class="wrap">
+      <p class="eyebrow reveal">04 · research</p>
+      <h2 class="px reveal">published papers</h2>
+      <div class="papers">
+        <a class="paper reveal" href="https://ieeexplore.ieee.org/document/11429412" target="_blank" rel="noopener noreferrer" aria-label="Lung Cancer Classification paper on IEEE">
+          <div class="work-panel frame"><div class="in">
+            <div class="scene art-lilac"><span class="cat-tag frame-sm"><span class="in">research</span></span><div class="laptop"><span class="glyph" aria-hidden="true">ai</span></div></div>
+          </div></div>
+          <span class="venue frame-sm"><span class="in" style="background:var(--panel);padding:2px 6px">IEEE</span></span>
+          <h3>Lung Cancer Classification</h3>
+          <p class="desc">an explainable hybrid transformer approach to classifying lung cancer from medical images.</p>
+          <span class="plink">ieeexplore.ieee.org <span class="arrow" aria-hidden="true">↗</span></span>
+        </a>
+        <a class="paper reveal" style="--d:.1s" href="https://link.springer.com/chapter/10.1007/978-3-032-11355-9_17" target="_blank" rel="noopener noreferrer" aria-label="Tomato Leaf Disease Detection chapter on Springer">
+          <div class="work-panel frame"><div class="in">
+            <div class="scene art-mint"><span class="cat-tag frame-sm"><span class="in">research</span></span><div class="laptop"><span class="glyph" aria-hidden="true">ml</span></div></div>
+          </div></div>
+          <span class="venue frame-sm"><span class="in" style="background:var(--panel);padding:2px 6px">Springer</span></span>
+          <h3>Tomato Leaf Disease Detection</h3>
+          <p class="desc">early detection of tomato leaf disease with YOLOv9 object detection.</p>
+          <span class="plink">link.springer.com <span class="arrow" aria-hidden="true">↗</span></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
   <section id="experience">
     <div class="wrap">
-      <p class="eyebrow reveal">04 · experience</p>
+      <p class="eyebrow reveal">05 · experience</p>
       <h2 class="px reveal">experience</h2>
       <div class="xp-grid">
         <article class="xp-card frame reveal">
@@ -621,7 +641,7 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
 
   <section id="about">
     <div class="wrap">
-      <p class="eyebrow reveal">05 · about</p>
+      <p class="eyebrow reveal">06 · about</p>
       <h2 class="px reveal">a bit about me</h2>
       <div class="about-grid">
         <div class="paras reveal">
@@ -688,7 +708,7 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
     <div class="bottom-bar">
       <span class="made">made in dhaka · 2026</span>
       <nav class="bottom-nav" aria-label="footer">
-        <a href="#stack">stack</a><span class="sep" aria-hidden="true">·</span><a href="#website">website</a><span class="sep" aria-hidden="true">·</span><a href="#work">work</a><span class="sep" aria-hidden="true">·</span><a href="#experience">experience</a><span class="sep" aria-hidden="true">·</span><a href="#about">about</a>
+        <a href="#stack">stack</a><span class="sep" aria-hidden="true">·</span><a href="#website">website</a><span class="sep" aria-hidden="true">·</span><a href="#work">work</a><span class="sep" aria-hidden="true">·</span><a href="#papers">papers</a><span class="sep" aria-hidden="true">·</span><a href="#experience">experience</a><span class="sep" aria-hidden="true">·</span><a href="#about">about</a>
       </nav>
       <a href="#top">back to top ↑</a>
     </div>
@@ -888,7 +908,7 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
     var spy=new IntersectionObserver(function(entries){
       entries.forEach(function(en){if(en.isIntersecting){setActive(en.target.id);}});
     },{rootMargin:"-38% 0px -55% 0px"});
-    ["stack","website","work","experience","about"].forEach(function(id){
+    ["stack","website","work","papers","experience","about"].forEach(function(id){
       var s=document.getElementById(id);if(s){spy.observe(s);}
     });
   }
