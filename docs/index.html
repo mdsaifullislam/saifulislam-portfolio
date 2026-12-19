@@ -152,6 +152,18 @@ header.open .mobile-nav{display:block}
 .paper .desc{color:var(--muted);font-size:1.02rem;line-height:1.6;margin-top:10px}
 .paper .plink{display:inline-block;margin-top:16px;font-weight:700}
 @media (max-width:1024px){.papers{grid-template-columns:1fr;gap:48px}}
+
+.site-xp{margin-top:44px}
+.site-xp .in{background:var(--panel);padding:26px 30px}
+.site-xp-head{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;align-items:flex-start}
+.site-xp h3{font-family:'Pixelify Sans',monospace;font-weight:700;font-size:1.35rem;line-height:1.2}
+.site-xp .org{font-weight:700;margin-top:5px}
+.site-xp .meta{color:var(--muted);font-size:.94rem;margin-top:3px}
+.site-xp ul{list-style:none;margin-top:18px;display:grid;grid-template-columns:1fr 1fr;gap:10px 36px;font-size:.99rem;line-height:1.5}
+.site-xp li{padding-left:24px;position:relative}
+.site-xp li::before{content:"";position:absolute;left:2px;top:8px;width:9px;height:9px;background:var(--green)}
+@media (max-width:1024px){.site-xp ul{grid-template-columns:1fr}}
+@media (max-width:640px){.site-xp .in{padding:22px}.site-xp-head{flex-direction:column;gap:12px}}
 .site-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;margin-top:48px;align-items:start}
 .site-grid .proj-stats{grid-template-columns:1fr;gap:0;margin-top:0}
 .site-grid .pstat{padding:16px 0}
@@ -540,6 +552,25 @@ setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();}
           <a class="plink" href="https://potakait.com" target="_blank" rel="noopener noreferrer">potakait.com <span class="arrow" aria-hidden="true">↗</span></a>
         </div>
       </div>
+
+      <article class="site-xp frame reveal">
+        <div class="in">
+          <div class="site-xp-head">
+            <div>
+              <h3>my experience here</h3>
+              <p class="org">Executive – Web Development · Potaka IT</p>
+              <p class="meta">full-time · dhaka, bangladesh · on-site</p>
+            </div>
+            <span class="xp-when frame-sm"><span class="in" style="background:var(--card);padding:2px 4px">sep 2026 – present</span></span>
+          </div>
+          <ul>
+            <li>manage and maintain the company website and web-based platforms</li>
+            <li>update product information, pricing, and catalogue data</li>
+            <li>support website operations, content updates, and daily technical needs</li>
+            <li>improve system functionality and reliability with web tech + databases</li>
+          </ul>
+        </div>
+      </article>
     </div>
   </section>
 
