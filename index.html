@@ -385,6 +385,15 @@ nav.main a.active::before,.mobile-nav a.active::before{content:"";display:inline
   .footer-scene{background-position:32% 50%}
   .tiles-big .tile:nth-child(5){grid-column:span 2}
 }
+@media (max-width:640px){
+  .site-grid{gap:28px;margin-top:36px}
+  .site-grid .glyph{font-size:clamp(2.3rem,12vw,4rem)}
+  .site-grid h3{font-size:1.55rem}
+  .papers{gap:40px;margin-top:36px}
+  .paper h3{font-size:1.35rem}
+  .paper .desc{font-size:.98rem}
+  .work-grid{gap:40px}
+}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{transition:none!important;animation:none!important}
