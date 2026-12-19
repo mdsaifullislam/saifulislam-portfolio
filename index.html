@@ -1,765 +1,732 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Md Saiful Islam — Full Stack Web Developer</title>
-<meta name="description" content="Md Saiful Islam is a Bangladesh-based full stack web developer specialising in Laravel and the MERN stack, with published research in IEEE and Springer.">
+<title>saiful islam · full stack web developer</title>
+<meta name="description" content="Md Saiful Islam is a Dhaka-based full stack web developer building web apps with Laravel and the MERN stack — inventory systems, ride-sharing, healthcare travel, and published AI research.">
 <meta name="author" content="Md Saiful Islam">
 <link rel="canonical" href="https://mdsaifullislam.github.io/saifulislam-portfolio/">
-<meta name="theme-color" content="#0f172a">
+<meta name="theme-color" content="#F6F1DE">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Md Saiful Islam — Full Stack Web Developer">
-<meta property="og:description" content="Bangladesh-based full stack web developer specialising in Laravel and the MERN stack. Builder of inventory, ride-sharing and healthcare travel systems, with research published in IEEE and Springer.">
+<meta property="og:title" content="saiful islam · full stack web developer">
+<meta property="og:description" content="dhaka, bangladesh. i build full-stack web apps with Laravel and the MERN stack.">
 <meta property="og:url" content="https://mdsaifullislam.github.io/saifulislam-portfolio/">
-<meta property="og:image" content="https://mdsaifullislam.github.io/saifulislam-portfolio/images/port.webp">
-<meta property="og:image:width" content="640">
-<meta property="og:image:height" content="640">
-<meta property="og:image:type" content="image/webp">
-<meta property="og:image:alt" content="Portrait of Md Saiful Islam">
-<meta property="og:site_name" content="Md Saiful Islam">
+<meta property="og:image" content="https://mdsaifullislam.github.io/saifulislam-portfolio/images/valley-day.webp">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Md Saiful Islam — Full Stack Web Developer">
-<meta name="twitter:description" content="Bangladesh-based full stack web developer specialising in Laravel and the MERN stack, with research published in IEEE and Springer.">
-<meta name="twitter:image" content="https://mdsaifullislam.github.io/saifulislam-portfolio/images/port.webp">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232563eb'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='32' font-weight='700' fill='%23ffffff' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Md Saiful Islam","jobTitle":"Full Stack Web Developer","email":"mailto:mdsaifulislam22203@gmail.com","telephone":"+8801778384700","url":"https://mdsaifullislam.github.io/saifulislam-portfolio/","image":"https://mdsaifullislam.github.io/saifulislam-portfolio/images/port.webp","address":{"@type":"PostalAddress","addressLocality":"Dhaka","addressCountry":"BD"},"alumniOf":{"@type":"CollegeOrUniversity","name":"International University of Business Agriculture and Technology"},"sameAs":["https://github.com/mdsaifullislam","https://www.linkedin.com/in/mdsaifullislam/","https://www.facebook.com/mdsaifullislam.me","https://www.instagram.com/saiful_soton/"]}
-</script>
+<meta name="twitter:title" content="saiful islam · full stack web developer">
+<meta name="twitter:description" content="dhaka, bangladesh. i build full-stack web apps with Laravel and the MERN stack.">
+<meta name="twitter:image" content="https://mdsaifullislam.github.io/saifulislam-portfolio/images/valley-day.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%236E9B12'/%3E%3Cpath d='M11 4H6v3h4v2H6v3h5' stroke='%23F6F1DE' stroke-width='2' fill='none'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Md Saiful Islam","jobTitle":"Full Stack Web Developer","email":"mailto:mdsaifulislam22203@gmail.com","telephone":"+8801778384700","url":"https://mdsaifullislam.github.io/saifulislam-portfolio/","image":"https://mdsaifullislam.github.io/saifulislam-portfolio/images/port.webp","address":{"@type":"PostalAddress","addressLocality":"Dhaka","addressCountry":"BD"},"worksFor":{"@type":"Organization","name":"Potaka IT"},"alumniOf":{"@type":"CollegeOrUniversity","name":"International University of Business Agriculture and Technology"},"sameAs":["https://github.com/mdsaifullislam","https://www.linkedin.com/in/mdsaifullislam/","https://www.facebook.com/mdsaifullislam.me","https://www.instagram.com/saiful_soton/"]}
+</script>
 <style>
 :root{
-  --ink:#0f172a; --body:#334155; --muted:#475569; --brand:#2563eb; --brand-dark:#1d4ed8;
-  --brand-deep:#0f4c81; --line:#e2e8f0; --bg:#f8fafc; --card:#ffffff; --soft:#eff6ff;
-  --radius:20px; --shadow:0 10px 30px rgba(15,23,42,.07); --shadow-lg:0 24px 60px rgba(15,23,42,.14);
-  --header-h:72px;
+  --cream:#F6F1DE; --ink:#17202A; --muted:#666B6E; --green:#6E9B12;
+  --panel:#EFE9D2; --card:#FFFEF8; --line:#DED6BC; --hl:#F7E7A8;
+  --notch:polygon(14px 0,calc(100% - 14px) 0,calc(100% - 14px) 5px,calc(100% - 5px) 5px,calc(100% - 5px) 14px,100% 14px,100% calc(100% - 14px),calc(100% - 5px) calc(100% - 14px),calc(100% - 5px) calc(100% - 5px),calc(100% - 14px) calc(100% - 5px),calc(100% - 14px) 100%,14px 100%,14px calc(100% - 5px),5px calc(100% - 5px),5px calc(100% - 14px),0 calc(100% - 14px),0 14px,5px 14px,5px 5px,14px 5px);
+  --notch-in:polygon(12px 0,calc(100% - 12px) 0,calc(100% - 12px) 4px,calc(100% - 4px) 4px,calc(100% - 4px) 12px,100% 12px,100% calc(100% - 12px),calc(100% - 4px) calc(100% - 12px),calc(100% - 4px) calc(100% - 4px),calc(100% - 12px) calc(100% - 4px),calc(100% - 12px) 100%,12px 100%,12px calc(100% - 4px),4px calc(100% - 4px),4px calc(100% - 12px),0 calc(100% - 12px),0 12px,4px 12px,4px 4px,12px 4px);
+  --notch-sm:polygon(8px 0,calc(100% - 8px) 0,calc(100% - 8px) 3px,calc(100% - 3px) 3px,calc(100% - 3px) 8px,100% 8px,100% calc(100% - 8px),calc(100% - 3px) calc(100% - 8px),calc(100% - 3px) calc(100% - 3px),calc(100% - 8px) calc(100% - 3px),calc(100% - 8px) 100%,8px 100%,8px calc(100% - 3px),3px calc(100% - 3px),3px calc(100% - 8px),0 calc(100% - 8px),0 8px,3px 8px,3px 3px,8px 3px);
 }
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header-h) + 16px)}
-body{font-family:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--body);line-height:1.65;font-size:16px;-webkit-font-smoothing:antialiased}
-img{max-width:100%;display:block}
-a{color:var(--brand);text-decoration:none}
-a:hover{color:var(--brand-dark)}
-:focus-visible{outline:3px solid #93c5fd;outline-offset:2px;border-radius:6px}
-::selection{background:#bfdbfe;color:var(--ink)}
-.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
-.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 18px;z-index:200;border-radius:0 0 10px 0;font-weight:600}
-.skip:focus{left:0;color:#fff}
-h1,h2,h3,h4{color:var(--ink);line-height:1.25;letter-spacing:-.01em}
-.eyebrow{font-size:.78rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--brand)}
-.section{padding:84px 0 8px}
-.section-head{margin-bottom:36px}
-.section-head h2{font-size:clamp(1.65rem,3.5vw,2.15rem);font-weight:800;margin-top:8px}
-.section-head p.lead{margin-top:10px;max-width:640px;color:var(--muted)}
-/* Header */
-header.site{position:sticky;top:0;z-index:100;height:var(--header-h);background:rgba(255,255,255,.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.header-in{display:flex;align-items:center;justify-content:space-between;height:var(--header-h);gap:16px}
-.logo{display:flex;align-items:center;gap:12px;color:var(--ink)}
-.logo-mark{width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,var(--brand),var(--brand-deep));color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.05rem;flex:none}
-.logo b{display:block;font-size:1rem;line-height:1.2;color:var(--ink)}
-.logo span{display:block;font-size:.75rem;color:var(--muted);line-height:1.2}
-nav.main{display:flex;gap:4px}
-nav.main a{color:var(--muted);font-weight:500;font-size:.94rem;padding:8px 12px;border-radius:9px;transition:color .15s,background .15s}
-nav.main a:hover{color:var(--ink);background:#f1f5f9}
-nav.main a.active{color:var(--brand);background:var(--soft)}
-.btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:11px 22px;font-weight:600;font-size:.94rem;border:1px solid transparent;cursor:pointer;transition:background .15s,border-color .15s,color .15s,transform .15s;font-family:inherit}
-.btn svg{width:17px;height:17px;flex:none}
-.btn-primary{background:var(--brand);color:#fff}
-.btn-primary:hover{background:var(--brand-dark);color:#fff}
-.btn-ghost{background:#fff;border-color:#cbd5e1;color:var(--ink)}
-.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
-.btn-sm{padding:9px 18px;font-size:.88rem}
-.hire{flex:none}
-.burger{display:none;width:44px;height:44px;border:1px solid var(--line);background:#fff;border-radius:11px;cursor:pointer;align-items:center;justify-content:center;color:var(--ink)}
-.burger svg{width:22px;height:22px}
-.mobile-nav{display:none;border-top:1px solid var(--line);background:#fff;padding:10px 20px 16px}
-.mobile-nav a{display:block;padding:11px 8px;color:var(--ink);font-weight:500;border-bottom:1px solid #f1f5f9}
-.mobile-nav a:last-of-type{border-bottom:0}
-.mobile-nav.open{display:block}
-/* Hero */
-.hero{padding:64px 0 24px;background:linear-gradient(180deg,#eaf2fb 0%,var(--bg) 88%)}
-.hero-grid{display:grid;grid-template-columns:1.25fr .85fr;gap:48px;align-items:center}
-.badge{display:inline-flex;align-items:center;gap:9px;background:#ecfdf5;border:1px solid #a7f3d0;color:#065f46;font-size:.8rem;font-weight:600;padding:7px 14px;border-radius:999px}
-.badge i{width:8px;height:8px;border-radius:50%;background:#10b981;flex:none}
-.hero h1{font-size:clamp(2.3rem,5.5vw,3.4rem);font-weight:800;margin-top:20px}
-.hero h1 .role{display:block;font-size:clamp(1.25rem,3vw,1.7rem);color:var(--brand);font-weight:700;margin-top:8px}
-.hero .intro{margin-top:20px;font-size:1.06rem;max-width:560px;color:var(--body)}
-.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-.socials{display:flex;gap:10px;margin-top:28px}
-.socials a{width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--muted);display:flex;align-items:center;justify-content:center;transition:all .18s}
-.socials a:hover{transform:translateY(-2px);background:var(--ink);border-color:var(--ink);color:#fff}
-.socials svg{width:19px;height:19px}
-.hero-photo{display:flex;justify-content:center}
-.photo-card{background:var(--card);border:1px solid var(--line);border-radius:28px;box-shadow:var(--shadow);padding:28px;text-align:center;max-width:360px;width:100%}
-.photo-ring{width:196px;height:196px;margin:4px auto 0;border-radius:50%;padding:5px;background:linear-gradient(135deg,var(--brand),#38bdf8)}
-.photo-ring img{width:100%;height:100%;border-radius:50%;object-fit:cover;background:#e2e8f0}
-.photo-card h2{font-size:1.3rem;margin-top:18px}
-.photo-card p{color:var(--muted);font-size:.94rem;margin-top:6px}
-.photo-meta{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px;text-align:left}
-.photo-meta div{background:var(--bg);border:1px solid #eef2f7;border-radius:14px;padding:12px 14px}
-.photo-meta small{display:block;font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-.photo-meta strong{display:block;color:var(--ink);font-size:.92rem;margin-top:3px}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:52px}
-.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;text-align:center;box-shadow:var(--shadow)}
-.stat b{display:block;font-size:1.55rem;color:var(--ink);font-weight:800}
-.stat span{display:block;font-size:.85rem;color:var(--muted);margin-top:2px}
-/* Cards & timeline */
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:28px}
-.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:22px;align-items:start}
-.about-grid p+p{margin-top:16px}
-.timeline{position:relative;margin-top:6px;padding-left:26px}
-.timeline::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:var(--line)}
-.t-item{position:relative;padding-bottom:26px}
-.t-item:last-child{padding-bottom:0}
-.t-item::before{content:"";position:absolute;left:-25px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--brand);border:3px solid #fff;box-shadow:0 0 0 2px var(--line)}
-.t-item h4{font-size:1rem}
-.t-item .org{color:var(--brand);font-weight:600;font-size:.9rem;margin-top:2px}
-.t-item .when{color:var(--muted);font-size:.85rem}
-.t-item .note{font-size:.9rem;margin-top:8px;color:var(--body)}
-.pill{display:inline-block;background:var(--soft);color:var(--brand-dark);font-size:.75rem;font-weight:700;padding:3px 10px;border-radius:999px;margin-left:8px;vertical-align:2px}
-.pill-green{background:#ecfdf5;color:#047857}
-/* Experience */
-.exp-top{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-.exp-top h3{font-size:1.25rem}
-.exp-top .company{color:var(--brand);font-weight:600;margin-top:4px}
-.exp-when{text-align:right;color:var(--muted);font-size:.92rem}
-.exp-when b{color:var(--ink);display:block}
-.exp-list{list-style:none;margin-top:22px;display:grid;gap:12px}
-.exp-list li{position:relative;padding-left:22px}
-.exp-list li::before{content:"";position:absolute;left:2px;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--brand)}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
-.chip{background:var(--soft);color:var(--brand-dark);font-size:.8rem;font-weight:600;padding:5px 12px;border-radius:999px}
-.chip-grey{background:#f1f5f9;color:#334155}
-/* Projects */
-.proj-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.proj{display:flex;flex-direction:column;transition:transform .18s,border-color .18s}
-.proj:hover{transform:translateY(-4px);border-color:#bfdbfe}
-.proj-icon{width:50px;height:50px;border-radius:14px;background:var(--soft);color:var(--brand);display:flex;align-items:center;justify-content:center;margin-bottom:18px}
-.proj-icon svg{width:25px;height:25px}
-.proj h3{font-size:1.14rem}
-.proj p{margin-top:10px;font-size:.95rem;flex:1}
-.proj .actions{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
-/* Skills */
-.skills-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.skill-card h3{font-size:1.05rem;display:flex;align-items:center;gap:10px}
-.skill-card h3 svg{width:20px;height:20px;color:var(--brand)}
-.skill-card ul{list-style:none;margin-top:16px;display:grid;gap:10px;font-size:.94rem}
-.skill-card li{position:relative;padding-left:20px}
-.skill-card li::before{content:"";position:absolute;left:2px;top:.6em;width:6px;height:6px;border-radius:2px;background:var(--brand)}
-/* Publications */
-.pub-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.pub{display:flex;flex-direction:column}
-.pub h3{font-size:1.08rem;margin-top:14px}
-.pub p{margin-top:12px;font-size:.95rem;flex:1}
-.pub-badge{align-self:flex-start;font-size:.75rem;font-weight:700;padding:5px 12px;border-radius:999px;background:#eff6ff;color:#1d4ed8}
-.pub-badge.springer{background:#ecfdf5;color:#047857}
-.pub-link{display:inline-flex;align-items:center;gap:7px;font-weight:600;margin-top:20px}
-.pub-link svg{width:16px;height:16px}
-/* Contact */
-.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}
-.info-list{display:grid;gap:12px;margin-top:22px}
-.info-item{display:flex;gap:14px;align-items:center;background:var(--bg);border:1px solid #eef2f7;border-radius:14px;padding:14px 16px}
-.info-item .ic{width:40px;height:40px;flex:none;border-radius:11px;background:var(--soft);color:var(--brand);display:flex;align-items:center;justify-content:center}
-.info-item .ic svg{width:19px;height:19px}
-.info-item small{display:block;font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
-.info-item a,.info-item span.val{color:var(--ink);font-weight:600;font-size:.95rem;word-break:break-all}
-.info-item a:hover{color:var(--brand)}
-form.contact-form{display:grid;gap:14px}
-form.contact-form label{font-weight:600;font-size:.9rem;color:var(--ink);display:block;margin-bottom:6px}
-form.contact-form input,form.contact-form textarea{width:100%;border:1px solid #cbd5e1;border-radius:12px;padding:12px 14px;font:inherit;font-size:.95rem;color:var(--ink);background:#fff}
-form.contact-form input:focus,form.contact-form textarea:focus{border-color:var(--brand);outline:3px solid #bfdbfe;outline-offset:0}
-form.contact-form textarea{resize:vertical;min-height:120px}
-/* Footer */
-footer.site{margin-top:96px;background:var(--ink);color:#cbd5e1}
-.footer-in{display:grid;grid-template-columns:1.2fr .8fr .8fr;gap:32px;padding:52px 0 36px}
-footer.site h3,footer.site h4{color:#fff}
-footer.site p{font-size:.92rem;margin-top:10px;max-width:340px}
-footer.site ul{list-style:none;display:grid;gap:9px;margin-top:14px;font-size:.94rem}
-footer.site a{color:#cbd5e1}
-footer.site a:hover{color:#fff}
-footer .socials a{background:transparent;border-color:#334155;color:#cbd5e1}
-footer .socials a:hover{background:#fff;border-color:#fff;color:var(--ink)}
-.footer-bottom{border-top:1px solid #1e293b;padding:20px 0 26px;font-size:.88rem;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-/* Modal */
-.modal{position:fixed;inset:0;z-index:150;display:none;align-items:flex-start;justify-content:center;padding:24px 16px;overflow-y:auto}
-.modal.open{display:flex}
-.modal-backdrop{position:fixed;inset:0;background:rgba(15,23,42,.62);backdrop-filter:blur(3px)}
-.modal-box{position:relative;background:#fff;border-radius:24px;max-width:760px;width:100%;margin:auto;padding:36px;box-shadow:var(--shadow-lg)}
-.modal-box h2{font-size:1.45rem;padding-right:48px}
-.modal-box .sub{color:var(--brand);font-weight:600;font-size:.88rem;text-transform:uppercase;letter-spacing:.08em;margin-top:4px}
-.modal-box h3{font-size:1.05rem;margin:26px 0 10px}
-.modal-box p,.modal-box li{font-size:.95rem}
-.modal-box ul{padding-left:20px;display:grid;gap:7px}
-.modal-close{position:absolute;top:18px;right:18px;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;color:var(--muted)}
-.modal-close:hover{color:var(--ink);border-color:#94a3b8}
-.modal-close svg{width:18px;height:18px}
-.modal-foot{margin-top:30px;padding-top:20px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-/* Back to top / reveal */
-#toTop{position:fixed;right:22px;bottom:22px;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .2s,background .15s;z-index:90}
-#toTop svg{width:20px;height:20px}
-#toTop.show{opacity:1;pointer-events:auto}
-#toTop:hover{background:var(--brand-dark)}
-.reveal{opacity:0;transform:translateY(18px);transition:opacity .55s ease,transform .55s ease}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font-family:Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+::selection{background:var(--green);color:#fff}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+section{padding:120px 0}
+.px{font-family:Silkscreen,monospace;font-weight:700;line-height:1.12}
+h2.px{font-size:clamp(2.2rem,5vw,4rem);letter-spacing:.01em}
+.arrow{color:var(--green);font-weight:700}
+/* loader */
+#loader{position:fixed;inset:0;z-index:200;background:var(--cream);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;transition:opacity .45s ease}
+#loader.done{opacity:0;pointer-events:none}
+#loader .load-text{font-family:Silkscreen,monospace;font-weight:700;font-size:22px;color:var(--ink)}
+#loader .squares{display:flex;gap:6px}
+#loader .squares i{width:10px;height:10px;background:transparent;box-shadow:inset 0 0 0 2px var(--ink)}
+#loader .squares i.on{background:var(--green)}
+/* notched bordered elements: ink shell + inner fill */
+.frame{background:var(--ink);clip-path:var(--notch);padding:3px}
+.frame>.in{background:var(--cream);clip-path:var(--notch-in);height:100%}
+.frame2{background:var(--ink);clip-path:var(--notch-sm);padding:2px}
+.frame2>.in{background:var(--card);clip-path:var(--notch-sm);height:100%}
+.frame-sm{background:var(--ink);clip-path:var(--notch-sm);padding:2px;display:inline-block}
+.frame-sm>.in{clip-path:var(--notch-sm);height:100%}
+/* buttons */
+.btn{display:inline-block;text-decoration:none;transition:transform .18s ease,filter .18s ease}
+.btn:hover{transform:translateY(-3px);filter:drop-shadow(4px 4px 0 rgba(23,32,42,.85))}
+.btn:active{transform:translateY(0);filter:none}
+.btn .in{display:flex;align-items:center;justify-content:center;gap:8px;padding:15px 28px;font-weight:700;font-size:1rem;white-space:nowrap}
+.btn-dark .in{background:var(--ink);color:var(--cream)}
+.btn-cream .in{background:var(--cream);color:var(--ink)}
+.btn-green .in{background:var(--green);color:#fff}
+.btn-sm .in{padding:10px 20px;font-size:.95rem}
+/* header */
+header{position:fixed;top:16px;left:50%;transform:translateX(-50%);width:min(1180px,calc(100% - 32px));z-index:60;transition:transform .35s ease,opacity .35s ease}
+header.hide{transform:translate(-50%,-160%);opacity:0;pointer-events:none}
+header .bar{position:relative;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 16px;min-height:58px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:700;font-size:19px}
+.brand img{width:28px;height:28px;object-fit:cover;clip-path:var(--notch-sm);background:var(--panel)}
+nav.main{position:absolute;left:50%;transform:translateX(-50%);display:flex;gap:28px}
+nav.main a{text-decoration:none;font-weight:600;font-size:16px}
+nav.main a:hover{color:var(--green)}
+header .say-hi .in{min-width:150px;min-height:44px;padding:10px 22px}
+.burger{display:none;background:none;border:0;cursor:pointer;padding:8px}
+.burger span{display:block;width:24px;height:3px;background:var(--ink);margin:5px 0}
+.mobile-nav{display:none;padding:6px 20px 18px;background:var(--cream);clip-path:var(--notch-in)}
+.mobile-nav a{display:block;padding:10px 2px;text-decoration:none;font-weight:600;border-top:1px solid var(--line)}
+header.open .mobile-nav{display:block}
+/* hero */
+.hero{position:relative;min-height:100svh;padding:0;display:flex;flex-direction:column;align-items:center;text-align:center;background:url("images/valley-day.webp") center/cover no-repeat;image-rendering:pixelated;overflow:hidden}
+.hero-inner{position:relative;z-index:3;pointer-events:none;padding:21vh 24px 0;max-width:1280px;width:100%}
+.hero-inner a{pointer-events:auto}
+.hero h1{font-size:clamp(3rem,7.4vw,7.5rem);letter-spacing:-.02em;color:var(--ink)}
+@media (min-width:721px){.hero h1{white-space:nowrap}}
+.hero p{margin:30px auto 0;max-width:760px;font-size:clamp(1.1rem,2.2vw,1.5rem);line-height:1.5;color:var(--ink);font-weight:500}
+.hero-ctas{margin-top:38px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.hero-ctas .btn .in{min-width:180px;min-height:56px}
+.dither{position:absolute;left:0;right:0;height:36px;z-index:2;pointer-events:none;background:repeating-conic-gradient(var(--cream) 0% 25%,transparent 0% 50%);background-size:14px 14px}
+.dither.bottom{bottom:0;-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 80%);mask-image:linear-gradient(to bottom,transparent 0,#000 80%)}
+.dither.top{top:0;-webkit-mask-image:linear-gradient(to top,transparent 0,#000 80%);mask-image:linear-gradient(to top,transparent 0,#000 80%)}
+/* movable character */
+.meadow{position:absolute;left:0;right:0;bottom:0;height:38%;z-index:1;cursor:pointer}
+.char{position:absolute;left:0;top:0;z-index:4;width:68px;height:96px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.char:focus-visible{outline:3px solid var(--green);outline-offset:4px}
+.char-shadow{position:absolute;left:50%;bottom:-5px;width:52px;height:11px;transform:translateX(-50%);background:rgba(23,32,42,.28);border-radius:50%}
+.char-bob{width:100%;height:100%}
+.char.walking .char-bob{animation:bob .34s steps(2,end) infinite}
+@keyframes bob{0%{transform:translateY(0) rotate(-1.2deg)}50%{transform:translateY(-6px) rotate(1.2deg)}100%{transform:translateY(0) rotate(-1.2deg)}}
+.char.hop .char-bob{animation:hop .55s steps(6,end)}
+@keyframes hop{0%{transform:translateY(0)}40%{transform:translateY(-26px)}70%{transform:translateY(-8px)}100%{transform:translateY(0)}}
+.char svg{width:100%;height:100%;display:block;shape-rendering:crispEdges;image-rendering:pixelated;transform:scaleX(var(--face,1))}
+.char .leg-l,.char .leg-r,.char .arm-l,.char .arm-r{transform-box:fill-box;transform-origin:50% 6%}
+.char.walking .leg-l{animation:swing .34s steps(2,end) infinite}
+.char.walking .leg-r{animation:swing .34s steps(2,end) infinite reverse}
+.char.walking .arm-l{animation:swing .34s steps(2,end) infinite reverse}
+.char.walking .arm-r{animation:swing .34s steps(2,end) infinite}
+@keyframes swing{0%{transform:rotate(16deg)}50%{transform:rotate(-16deg)}100%{transform:rotate(16deg)}}
+.char .arm-r{transition:transform .25s steps(4,end)}
+.char.waving .arm-r{transform:rotate(-145deg)}
+.char-bubble{position:absolute;bottom:calc(100% + 12px);left:58%;z-index:5;white-space:nowrap;pointer-events:none;clip-path:var(--notch-sm)}
+.char-bubble .in{padding:9px 16px;font-weight:600;font-size:.95rem;color:var(--ink);clip-path:var(--notch-sm)}
+.char::before{content:"";position:absolute;bottom:calc(100% + 5px);left:calc(58% + 16px);width:12px;height:12px;background:var(--ink);transform:rotate(45deg);z-index:4}
+.char.bubble-left .char-bubble{left:auto;right:58%}
+.char.bubble-left::before{left:auto;right:calc(58% + 16px)}
+.char-bubble.pop{animation:pop .35s steps(4,end)}
+@keyframes pop{0%{transform:scale(.82)}55%{transform:scale(1.1)}100%{transform:scale(1)}}
+.meadow-hint{position:absolute;right:20px;bottom:52px;z-index:2;pointer-events:none;font-family:Silkscreen,monospace;font-size:.72rem;color:var(--ink);opacity:.65;background:rgba(246,241,222,.7);padding:5px 10px;transition:opacity .5s ease}
+.meadow-hint.gone{opacity:0}
+/* stack */
+.label-bar{margin-top:44px}
+.label-bar .in{display:flex;align-items:center;min-height:46px;padding:10px 20px;font-weight:700;font-size:1rem;gap:10px}
+.label-bar.dark .in{background:var(--ink);color:var(--cream)}
+.label-bar.light .in{background:var(--cream);color:var(--ink)}
+.tiles-big{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin:34px 0 14px}
+.tile{transition:transform .2s ease,filter .2s ease;transform:translateY(var(--off,0px))}
+.tile:hover{transform:translateY(calc(var(--off,0px) - 3px));filter:drop-shadow(4px 4px 0 rgba(23,32,42,.85))}
+.tile .in{display:flex;align-items:center;justify-content:center;text-align:center;padding:18px 10px}
+.tiles-big .tile .in{min-height:146px}
+.tiles-big .tile:nth-child(1){--off:12px}.tiles-big .tile:nth-child(2){--off:2px}
+.tiles-big .tile:nth-child(3){--off:-10px}.tiles-big .tile:nth-child(4){--off:2px}
+.tiles-big .tile:nth-child(5){--off:12px}
+.tile .word{font-family:Silkscreen,monospace;font-weight:700;font-size:clamp(1.05rem,2vw,1.55rem);line-height:1.2}
+.tiles-small{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:22px}
+.tiles-small .tile .in{min-height:92px}
+.tiles-small .word{font-size:1rem}
+/* projects */
+.projects{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:48px}
+.proj{display:block;text-decoration:none}
+.proj-panel{transition:transform .2s ease,filter .2s ease}
+.proj:hover .proj-panel{transform:translateY(-3px);filter:drop-shadow(5px 5px 0 rgba(23,32,42,.85))}
+.proj-panel .in{background:var(--card);overflow:hidden}
+.chrome{height:36px;background:var(--ink);color:var(--cream);display:flex;align-items:center;padding:0 14px;position:relative}
+.chrome .dots{display:flex;gap:6px}
+.chrome .dots i{width:9px;height:9px;background:var(--cream);display:block}
+.chrome .dots i:nth-child(2){background:var(--green)}
+.chrome .url{position:absolute;left:50%;transform:translateX(-50%);font-family:Silkscreen,monospace;font-size:.78rem;white-space:nowrap}
+.scene{aspect-ratio:1.45/1;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.scene::before{content:"";position:absolute;inset:0;background:repeating-conic-gradient(rgba(23,32,42,.06) 0% 25%,transparent 0% 50%);background-size:22px 22px}
+.scene .glyph{font-family:Silkscreen,monospace;font-weight:700;font-size:clamp(4rem,8vw,6.5rem);color:var(--ink);position:relative;line-height:1}
+.scene .pxsq{position:absolute;width:14px;height:14px;background:var(--ink)}
+.scene .pxsq.g{background:var(--green)}
+.art-green{background:#DCEBC2}.art-blue{background:#CFE4F2}.art-peach{background:#F6DFC8}
+.art-lilac{background:#E2D8F2}.art-yellow{background:#F3E5B8}.art-mint{background:#CDEBD8}
+.proj-stats{display:grid;grid-template-columns:repeat(3,1fr);margin-top:26px}
+.pstat{padding:2px 18px}
+.pstat:first-child{padding-left:0}
+.pstat + .pstat{border-left:2px solid var(--line)}
+.pstat .k{font-family:Silkscreen,monospace;font-size:.72rem;color:var(--muted);text-transform:lowercase}
+.pstat .v{font-family:Silkscreen,monospace;font-weight:700;font-size:clamp(1.3rem,2.4vw,2.25rem);line-height:1.15;margin:4px 0}
+.pstat:first-child .v{color:var(--green)}
+.pstat .c{font-size:.9rem;color:var(--muted);line-height:1.45}
+.proj h3{font-family:Silkscreen,monospace;font-weight:700;font-size:1.85rem;margin-top:26px;line-height:1.2}
+.proj .desc{color:var(--muted);font-size:1.03rem;margin-top:10px;max-width:520px}
+.proj .plink{display:inline-block;margin-top:16px;font-weight:700}
+.proj:hover .plink{text-decoration:underline;text-underline-offset:4px}
+/* work grid */
+.work-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap}
+.work-head p{color:var(--muted);max-width:420px;font-size:1.05rem;text-align:right}
+.work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:64px 40px;margin-top:52px}
+.work-item{display:block;text-decoration:none}
+.work-panel{transition:transform .2s ease,filter .2s ease}
+.work-item:hover .work-panel{transform:translateY(-3px);filter:drop-shadow(5px 5px 0 rgba(23,32,42,.85))}
+.work-panel .in{overflow:hidden;background:var(--card)}
+.work-panel .scene{aspect-ratio:1.46/1}
+.work-panel .glyph{font-size:clamp(3rem,5vw,4.2rem)}
+.laptop{position:relative;width:62%;aspect-ratio:16/10;background:var(--card);box-shadow:inset 0 0 0 3px var(--ink);display:flex;align-items:center;justify-content:center}
+.laptop::after{content:"";position:absolute;left:-7%;right:-7%;bottom:-11px;height:8px;background:var(--ink)}
+.work-title{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:20px}
+.work-title h3{font-family:Silkscreen,monospace;font-weight:700;font-size:1.45rem;line-height:1.25}
+.go-chip{flex:0 0 auto;width:38px;height:38px;background:var(--ink);color:var(--cream);display:flex;align-items:center;justify-content:center;font-size:1.05rem;clip-path:var(--notch-sm);opacity:0;transform:translate(5px,-5px);transition:.2s ease}
+.work-item:hover .go-chip,.work-item:focus-visible .go-chip{opacity:1;transform:none}
+.work-meta{color:var(--muted);font-size:.94rem;margin-top:7px}
+/* about */
+.about-grid{display:grid;grid-template-columns:55fr 38fr;gap:64px;margin-top:44px;align-items:start}
+.about-grid .paras p{font-size:clamp(1.15rem,1.8vw,1.3rem);line-height:1.55;margin-bottom:24px}
+.about-grid .paras strong{font-weight:700}
+.hl{background:var(--hl);padding:0 5px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.panel .in{background:var(--panel);padding:36px}
+.panel h3{font-family:Silkscreen,monospace;font-weight:700;font-size:1.15rem;margin-bottom:16px}
+.now{list-style:none}
+.now li{display:flex;gap:12px;align-items:flex-start;padding:6px 0;font-size:1rem;font-weight:500}
+.now li::before{content:"";flex:0 0 auto;width:11px;height:11px;background:var(--green);margin-top:8px}
+.panel hr{border:0;border-top:2px solid var(--line);margin:28px 0}
+.exp-row{display:flex;justify-content:space-between;gap:18px;padding:8px 0;font-size:.98rem}
+.exp-row b{font-weight:700}
+.exp-row span{color:var(--muted);white-space:nowrap;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:9px}
+.chip{background:var(--ink);clip-path:var(--notch-sm);padding:1.5px;display:inline-block}
+.chip span{display:block;background:var(--card);clip-path:var(--notch-sm);padding:5px 13px;font-size:.86rem;font-weight:600}
+/* footer */
+footer{position:relative}
+.footer-scene{position:relative;min-height:100svh;background:url("images/valley-dusk.webp") center/cover no-repeat;image-rendering:pixelated;color:#fff;text-align:center;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:130px 24px 110px}
+.footer-scene h2{font-size:clamp(2.6rem,7vw,6.8rem);color:var(--cream);line-height:1.08;text-shadow:4px 4px 0 rgba(23,32,42,.45)}
+.plaque{display:inline-block;margin-top:14px}
+.plaque .in{background:var(--ink);color:var(--cream);padding:8px 34px 14px}
+.contact-card{margin-top:44px;width:min(560px,100%)}
+.contact-card .in{background:var(--cream);color:var(--ink);padding:34px 40px}
+.contact-card p{font-size:1.05rem;font-weight:500}
+.contact-btns{margin-top:24px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.contact-mail{display:inline-flex;align-items:center;gap:9px;margin-top:26px;font-weight:700;text-underline-offset:5px}
+.dot{width:10px;height:10px;background:var(--green);display:inline-block;flex:0 0 auto}
+.contact-phone{display:block;margin-top:9px;color:var(--muted);font-weight:600}
+.contact-phone a{text-decoration:none}
+.contact-card hr{border:0;border-top:2px solid var(--line);margin:26px 0 20px}
+.socials{display:flex;gap:22px;flex-wrap:wrap;justify-content:center}
+.socials a{text-decoration:none;font-weight:700}
+.socials a:hover{text-decoration:underline;text-underline-offset:4px}
+.bottom-bar{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;padding:26px 0 34px}
+.bottom-bar .made{color:var(--muted);font-weight:600}
+.bottom-bar a{font-weight:700;text-decoration:none}
+.bottom-bar a:hover{text-decoration:underline;text-underline-offset:4px}
+/* reveal */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s ease;transition-delay:var(--d,0s)}
 .reveal.in{opacity:1;transform:none}
-/* Responsive */
-@media(max-width:960px){
-  .hero-grid{grid-template-columns:1fr;gap:36px}
-  .hero-photo{order:-1}
-  .photo-card{max-width:320px;padding:22px}
-  .photo-ring{width:150px;height:150px}
-  .proj-grid{grid-template-columns:1fr 1fr}
-  .skills-grid{grid-template-columns:1fr 1fr}
-  .about-grid,.contact-grid{grid-template-columns:1fr}
+@media (max-width:1024px){
+  section{padding:90px 0}
+  .tiles-big{grid-template-columns:repeat(3,1fr)}
+  .tiles-big .tile{--off:0px!important}
+  .tiles-small{grid-template-columns:repeat(4,1fr)}
+  .projects{grid-template-columns:1fr;gap:64px}
+  .work-grid{grid-template-columns:repeat(2,1fr)}
+  .about-grid{grid-template-columns:1fr;gap:48px}
   nav.main{display:none}
-  .burger{display:flex}
-  .hire{display:none}
+  .burger{display:block}
 }
-@media(max-width:600px){
-  .section{padding:60px 0 4px}
-  .hero{padding:40px 0 16px}
-  .stats{grid-template-columns:1fr 1fr}
-  .proj-grid,.pub-grid,.skills-grid{grid-template-columns:1fr}
-  .footer-in{grid-template-columns:1fr}
-  .exp-when{text-align:left}
-  .card{padding:22px}
-  .modal-box{padding:26px 20px}
-  .hero-ctas .btn{flex:1;justify-content:center}
+@media (max-width:640px){
+  section{padding:76px 0}
+  header .say-hi{display:none}
+  .tiles-big{grid-template-columns:repeat(2,1fr)}
+  .tiles-big .tile .in{min-height:104px}
+  .tiles-small{grid-template-columns:repeat(3,1fr)}
+  .tiles-small .tile .in{min-height:76px}
+  .work-grid{grid-template-columns:1fr;gap:48px}
+  .work-head p{text-align:left}
+  .proj-stats{grid-template-columns:1fr;gap:16px}
+  .pstat{padding:0}
+  .pstat + .pstat{border-left:0;border-top:2px solid var(--line);padding-top:14px}
+  .hero-inner{padding-top:16vh}
+  .char{width:52px;height:74px}
+  .char-bubble .in{font-size:.85rem;padding:7px 12px}
+  .meadow-hint{display:none}
+  .contact-card .in{padding:28px 22px}
+  .bottom-bar{justify-content:center;text-align:center}
 }
-@media(prefers-reduced-motion:reduce){
+@media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  .reveal{opacity:1;transform:none;transition:none}
-  *{transition:none!important;animation:none!important}
-}
-@media print{
-  header.site,#toTop,.burger,.mobile-nav,.hero-ctas,form.contact-form,.modal{display:none!important}
-  body{background:#fff}
+  *,*::before,*::after{transition:none!important;animation:none!important}
   .reveal{opacity:1;transform:none}
-  .section{padding:28px 0 0}
-  .card,.stat{box-shadow:none}
-  footer.site{background:#fff;color:var(--ink)}
-  footer.site h3,footer.site h4{color:var(--ink)}
-  footer.site a{color:var(--ink)}
+  #loader{display:none}
 }
 </style>
-<noscript><style>.reveal{opacity:1 !important;transform:none !important;transition:none !important}</style></noscript>
+<noscript><style>#loader{display:none}.reveal{opacity:1;transform:none}</style></noscript>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="i-gh" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd"/></symbol><symbol id="i-li" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" clip-rule="evenodd"/></symbol><symbol id="i-fb" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" clip-rule="evenodd"/></symbol><symbol id="i-wa" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.457L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.42 9.864-9.864.002-2.637-1.03-5.112-2.905-6.986C16.658 1.88 14.19.847 11.56.845 6.123.845 1.7 5.267 1.697 10.702c-.001 1.784.465 3.53 1.346 5.078l-.98 3.577 3.666-.962zm10.874-7.585c-.321-.16-1.9-.938-2.193-1.046-.293-.108-.507-.16-.721.16-.215.32-.83 1.046-1.016 1.261-.186.216-.372.242-.693.082-.321-.16-1.354-.499-2.58-1.593-.952-.85-1.595-1.899-1.782-2.22-.186-.32-.02-.492.14-.651.144-.143.32-.375.48-.563.16-.188.214-.32.322-.533.108-.213.054-.4-.027-.56-.08-.16-.72-1.734-.987-2.378-.26-.626-.525-.541-.721-.551-.186-.01-.4-.01-.615-.01-.215 0-.564.08-.86.4-.295.32-1.127 1.101-1.127 2.684 0 1.584 1.153 3.115 1.313 3.329.16.213 2.269 3.465 5.496 4.858.768.331 1.367.529 1.834.678.77.244 1.472.21 2.025.127.618-.093 1.9-.778 2.169-1.493.269-.715.269-1.329.188-1.459-.08-.13-.294-.21-.615-.37z" clip-rule="evenodd"/></symbol><symbol id="i-ig" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" clip-rule="evenodd"/></symbol></defs></svg>
-<header class="site">
-  <div class="wrap header-in">
-    <a class="logo" href="#home" aria-label="Md Saiful Islam — home">
-      <span class="logo-mark" aria-hidden="true">S</span>
-      <span><b>Md Saiful Islam</b><span>Full Stack Web Developer</span></span>
+
+<div id="loader" aria-hidden="true">
+  <div class="load-text">loading world</div>
+  <div class="squares" id="load-squares"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+</div>
+<script>
+(function(){var l=document.getElementById("loader");if(!l)return;
+setTimeout(function(){l.classList.add("done");setTimeout(function(){l.remove();},600);},2200);})();
+</script>
+
+<header id="site-header" class="frame">
+  <div class="in bar">
+    <a class="brand" href="#top" aria-label="saiful — back to top">
+      <img src="images/port.webp" alt="" width="28" height="28">
+      <span>saiful</span>
     </a>
-    <nav class="main" aria-label="Primary">
-      <a href="#about">About</a>
-      <a href="#experience">Experience</a>
-      <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
-      <a href="#publications">Publications</a>
-      <a href="#contact">Contact</a>
+    <nav class="main" aria-label="main">
+      <a href="#stack">stack</a>
+      <a href="#projects">projects</a>
+      <a href="#work">work</a>
+      <a href="#about">about</a>
     </nav>
-    <a class="btn btn-primary btn-sm hire" href="#contact">Hire Me</a>
-    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    <a class="btn btn-green frame-sm say-hi" href="mailto:mdsaifulislam22203@gmail.com"><span class="in">say hi →</span></a>
+    <button class="burger" id="burger" aria-label="open menu" aria-expanded="false" aria-controls="mobile-nav">
+      <span></span><span></span><span></span>
     </button>
   </div>
-  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile">
-    <a href="#about">About</a>
-    <a href="#experience">Experience</a>
-    <a href="#projects">Projects</a>
-    <a href="#skills">Skills</a>
-    <a href="#publications">Publications</a>
-    <a href="#contact">Contact</a>
-    <a href="#contact" style="color:var(--brand);font-weight:700">Hire Me</a>
+  <nav class="mobile-nav" id="mobile-nav" aria-label="mobile">
+    <a href="#stack">stack</a>
+    <a href="#projects">projects</a>
+    <a href="#work">work</a>
+    <a href="#about">about</a>
+    <a href="#contact">contact</a>
+    <a href="mailto:mdsaifulislam22203@gmail.com">say hi →</a>
   </nav>
 </header>
-<main id="main">
-<!-- HERO -->
-<section class="hero" id="home">
-  <div class="wrap">
-    <div class="hero-grid">
-      <div>
-        <span class="badge"><i aria-hidden="true"></i>Open to Opportunities</span>
-        <h1>Md Saiful Islam <span class="role">Full Stack Web Developer</span></h1>
-        <p class="intro">I&rsquo;m a Bangladesh-based developer, a passionate Linux user, and an expert in both Laravel and the MERN stack (React, Node.js, Express, and MongoDB). I enjoy turning real-world ideas into simple, useful, and polished user experiences.</p>
-        <div class="hero-ctas">
-          <a class="btn btn-primary" href="#projects">View Projects</a>
-          <a class="btn btn-ghost" href="#contact">Contact Me</a>
-          <a class="btn btn-ghost" href="MD_SAIFUL_ISLAM_RESUME.pdf" download="MD_SAIFUL_ISLAM_RESUME.pdf">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
-            Download Resume</a>
-        </div>
-        <div class="socials">
-          <a href="https://github.com/mdsaifullislam" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile"><svg fill="currentColor" aria-hidden="true"><use href="#i-gh"/></svg></a>
-          <a href="https://www.linkedin.com/in/mdsaifullislam/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile"><svg fill="currentColor" aria-hidden="true"><use href="#i-li"/></svg></a>
-          <a href="https://www.facebook.com/mdsaifullislam.me" target="_blank" rel="noopener noreferrer" aria-label="Facebook profile"><svg fill="currentColor" aria-hidden="true"><use href="#i-fb"/></svg></a>
-          <a href="https://wa.me/8801778384700" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp"><svg fill="currentColor" aria-hidden="true"><use href="#i-wa"/></svg></a>
-          <a href="https://www.instagram.com/saiful_soton/" target="_blank" rel="noopener noreferrer" aria-label="Instagram profile"><svg fill="currentColor" aria-hidden="true"><use href="#i-ig"/></svg></a>
-        </div>
-      </div>
-      <div class="hero-photo">
-        <div class="photo-card">
-          <div class="photo-ring"><img src="images/port.webp" alt="Portrait of Md Saiful Islam" width="640" height="640" loading="eager" fetchpriority="high"></div>
-          <h2>Md Saiful Islam</h2>
-          <p>Passionate about building job-ready full-stack products, solving real problems, and growing with a strong engineering team.</p>
-          <div class="photo-meta">
-            <div><small>Location</small><strong>Dhaka, Bangladesh</strong></div>
-            <div><small>Focus</small><strong>Frontend + Backend</strong></div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="stats" role="list" aria-label="Career highlights">
-      <div class="stat" role="listitem"><b>3</b><span>Full-stack projects built</span></div>
-      <div class="stat" role="listitem"><b>2</b><span>Research publications</span></div>
-      <div class="stat" role="listitem"><b>2</b><span>Stacks — Laravel &amp; MERN</span></div>
-      <div class="stat" role="listitem"><b>3.27</b><span>BSc CSE CGPA (IUBAT)</span></div>
-    </div>
-  </div>
-</section>
 
-<!-- ABOUT -->
-<section class="section reveal" id="about">
-  <div class="wrap">
-    <div class="section-head">
-      <p class="eyebrow">About</p>
-      <h2>A simple, clear introduction</h2>
-    </div>
-    <div class="about-grid">
-      <div class="card">
-        <p>I&rsquo;m Md Saiful Islam, a full stack web developer, a passionate Linux user, and a graduate with a BSc in Computer Science and Engineering. I specialize in both Laravel and the MERN stack (React, Node.js, Express, MongoDB), and I enjoy building web applications that are responsive, secure, and easy to navigate.</p>
-        <p>My recent work includes systems for inventory management, real-time ride sharing, and healthcare travel coordination. I&rsquo;m currently looking for an entry-level software engineering opportunity where I can contribute, learn fast, and keep improving my ability to build reliable products for real users.</p>
-        <div class="chips" aria-label="Core technologies">
-          <span class="chip chip-grey">Laravel</span><span class="chip chip-grey">PHP</span><span class="chip chip-grey">React</span><span class="chip chip-grey">Node.js</span><span class="chip chip-grey">Express.js</span><span class="chip chip-grey">MongoDB</span><span class="chip chip-grey">Tailwind CSS</span><span class="chip chip-grey">REST APIs</span><span class="chip chip-grey">Linux</span>
-        </div>
-      </div>
-      <div class="card">
-        <h3 style="margin-bottom:20px">Education</h3>
-        <div class="timeline">
-          <div class="t-item">
-            <h4>BSc in Computer Science and Engineering <span class="pill">CGPA 3.27</span></h4>
-            <p class="org">International University of Business Agriculture and Technology</p>
-            <p class="when">May 2022 &ndash; June 2026</p>
-            <p class="note"><strong>Relevant Coursework:</strong> Data Structures and Algorithms, Database Systems, Software Engineering, Operating Systems, Computer Networks, Machine Learning.</p>
-          </div>
-          <div class="t-item">
-            <h4>Higher Secondary Certificate (HSC) <span class="pill pill-green">GPA 5.00</span></h4>
-            <p class="org">Govt. Rajendra College</p>
-            <p class="when">Passed: 2020</p>
-          </div>
-          <div class="t-item">
-            <h4>Secondary School Certificate (SSC) <span class="pill pill-green">GPA 5.00</span></h4>
-            <p class="org">Komorpur Abdul Aziz Institution</p>
-            <p class="when">Passed: 2018</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+<main id="top">
 
-<!-- EXPERIENCE -->
-<section class="section reveal" id="experience">
-  <div class="wrap">
-    <div class="section-head">
-      <p class="eyebrow">Experience</p>
-      <h2>Professional experience</h2>
+  <section class="hero" id="hero" aria-label="intro">
+    <div class="hero-inner">
+      <h1 class="px">hey, i'm saiful.</h1>
+      <p>dhaka, bangladesh. i build full-stack web apps<br>with Laravel and the MERN stack.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-dark frame" href="#work"><span class="in">see my work ↓</span></a>
+        <a class="btn btn-cream frame" href="MD_SAIFUL_ISLAM_RESUME.pdf" download><span class="in">download resume →</span></a>
+      </div>
     </div>
-    <article class="card">
-      <div class="exp-top">
-        <div>
-          <h3>Executive &ndash; Web Development</h3>
-          <p class="company">Potaka IT &middot; Full-time</p>
-        </div>
-        <div class="exp-when"><b>Sep 2026 &ndash; Present</b>Dhaka, Bangladesh &middot; On-site</div>
+    <div class="meadow" id="meadow" aria-hidden="true"></div>
+    <div class="char" id="char" tabindex="0" role="button" aria-label="saiful character — use arrow keys to move, or click the meadow">
+      <div class="char-bubble frame-sm" id="char-bubble"><div class="in" id="char-bubble-text">hi! i'm saiful</div></div>
+      <div class="char-bob">
+        <svg viewBox="0 0 24 34" aria-hidden="true" focusable="false">
+          <g class="arm-l"><rect x="3" y="14" width="3" height="9" fill="#16283A"/><rect x="3" y="23" width="3" height="2" fill="#F2C49B"/></g>
+          <g class="leg-l"><rect x="7" y="23" width="4" height="8" fill="#22384F"/><rect x="6" y="31" width="5" height="2" fill="#0E1720"/></g>
+          <g class="leg-r"><rect x="13" y="23" width="4" height="8" fill="#1B2E42"/><rect x="13" y="31" width="5" height="2" fill="#0E1720"/></g>
+          <rect x="6" y="14" width="12" height="9" fill="#16283A"/>
+          <rect x="11" y="12" width="2" height="2" fill="#E8B184"/>
+          <rect x="8" y="5" width="8" height="7" fill="#F2C49B"/>
+          <rect x="9" y="8" width="2" height="2" fill="#17202A"/>
+          <rect x="14" y="8" width="2" height="2" fill="#17202A"/>
+          <rect x="11" y="11" width="3" height="1" fill="#9A5B3C"/>
+          <rect x="6" y="0" width="12" height="2" fill="#2A1D16"/>
+          <rect x="5" y="2" width="14" height="3" fill="#2A1D16"/>
+          <rect x="5" y="5" width="3" height="4" fill="#2A1D16"/>
+          <rect x="16" y="5" width="3" height="4" fill="#2A1D16"/>
+          <g class="arm-r"><rect x="18" y="14" width="3" height="9" fill="#16283A"/><rect x="18" y="23" width="3" height="2" fill="#F2C49B"/></g>
+        </svg>
       </div>
-      <ul class="exp-list">
-        <li>Manage and maintain company software systems and web-based platforms</li>
-        <li>Manage and update product information, pricing, and catalogue data</li>
-        <li>Support website operations, content updates, and day-to-day technical requirements</li>
-        <li>Work with web technologies and databases to improve system functionality and reliability</li>
-        <li>Assist with troubleshooting and technical problem-solving across business operations</li>
-      </ul>
-      <div class="chips">
-        <span class="chip">Web Development</span><span class="chip">React</span><span class="chip">Next.js</span><span class="chip">PHP</span>
-      </div>
-    </article>
-  </div>
-</section>
+      <div class="char-shadow" aria-hidden="true"></div>
+    </div>
+    <div class="meadow-hint" id="meadow-hint" aria-hidden="true">click the grass — i'll walk there</div>
+    <div class="dither bottom" aria-hidden="true"></div>
+  </section>
 
-<!-- PROJECTS -->
-<section class="section reveal" id="projects">
-  <div class="wrap">
-    <div class="section-head">
-      <p class="eyebrow">Portfolio</p>
-      <h2>Projects I&rsquo;ve built</h2>
-      <p class="lead">Full-stack applications built with Laravel, the MERN stack, and PHP/MySQL — each solving a real operational problem.</p>
-    </div>
-    <div class="proj-grid">
-      <article class="card proj">
-        <div class="proj-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8l-9-5-9 5v8l9 5 9-5V8z"/><path d="M3 8l9 5 9-5"/><path d="M12 13v8"/></svg></div>
-        <h3>Inventory Management System</h3>
-        <p>A modern, full-featured web application built on Laravel 13, Tailwind CSS, and Vite, designed to streamline stock tracking, warehouse organization, employee management, and report export.</p>
-        <div class="chips"><span class="chip">Laravel 13</span><span class="chip">Tailwind CSS</span><span class="chip">Vite</span></div>
-        <div class="actions">
-          <a class="btn btn-ghost btn-sm" href="https://github.com/mdsaifullislam/inventory-management" target="_blank" rel="noopener noreferrer">GitHub</a>
-          <button class="btn btn-primary btn-sm" type="button" data-modal="modal-inventory">Details</button>
-        </div>
-      </article>
-      <article class="card proj">
-        <div class="proj-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6.5 17l1.6-5.2A2 2 0 0110 10.4h4a2 2 0 011.9 1.4L17.5 17"/><path d="M3 17v2m18-2v2"/><circle cx="7.5" cy="19.5" r="1.6"/><circle cx="16.5" cy="19.5" r="1.6"/></svg></div>
-        <h3>transiQo — MERN Ride-Sharing</h3>
-        <p>A modern, full-stack ride-sharing application built with the MERN stack (MongoDB, Express, React, Node.js), featuring real-time Socket.IO communication, Leaflet map routing, dynamic fare calculation, and passenger/driver/admin dashboards.</p>
-        <div class="chips"><span class="chip">React 18</span><span class="chip">Express</span><span class="chip">Socket.io</span><span class="chip">MongoDB</span></div>
-        <div class="actions">
-          <a class="btn btn-ghost btn-sm" href="https://github.com/mdsaifullislam/transiQo" target="_blank" rel="noopener noreferrer">GitHub</a>
-          <button class="btn btn-primary btn-sm" type="button" data-modal="modal-transiqo">Details</button>
-        </div>
-      </article>
-      <article class="card proj">
-        <div class="proj-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 8.6a5 5 0 00-8.8-3.1A5 5 0 003.2 8.6c0 4.6 5.4 8.1 8.8 10.4 3.4-2.3 8.8-5.8 8.8-10.4z"/><path d="M12 8v6M9 11h6"/></svg></div>
-        <h3>MedTour Services</h3>
-        <p>A comprehensive, multi-role web-based application designed to bridge the gap between world-class medical healthcare and international travel support, handling patients, appointments, hotels, transport, and visas.</p>
-        <div class="chips"><span class="chip">PHP 8</span><span class="chip">MySQL</span><span class="chip">Tailwind CSS</span><span class="chip">Vanilla JS</span></div>
-        <div class="actions">
-          <a class="btn btn-ghost btn-sm" href="https://github.com/mdsaifullislam/medtour" target="_blank" rel="noopener noreferrer">GitHub</a>
-          <button class="btn btn-primary btn-sm" type="button" data-modal="modal-medtour">Details</button>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
+  <section id="stack">
+    <div class="wrap">
+      <h2 class="px reveal">stack i build with</h2>
 
-<!-- SKILLS -->
-<section class="section reveal" id="skills">
-  <div class="wrap">
-    <div class="section-head">
-      <p class="eyebrow">Technical Skills</p>
-      <h2>What I work with</h2>
-    </div>
-    <div class="skills-grid">
-      <div class="card skill-card">
-        <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M7 21h10"/></svg>Frontend</h3>
-        <ul><li>React.js</li><li>JavaScript (ES6+)</li><li>HTML5 / CSS3</li><li>Tailwind CSS</li><li>Responsive UI Design</li></ul>
+      <div class="label-bar dark frame reveal">
+        <div class="in">core stack — Laravel + MERN, shipped to production <span class="arrow" aria-hidden="true">↗</span></div>
       </div>
-      <div class="card skill-card">
-        <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></svg>Backend</h3>
-        <ul><li>Laravel (PHP)</li><li>Node.js</li><li>Express.js</li><li>REST APIs</li><li>JWT Authentication</li><li>Socket.io</li></ul>
+      <div class="tiles-big">
+        <div class="tile frame2 reveal"><div class="in"><span class="word">Laravel</span></div></div>
+        <div class="tile frame2 reveal" style="--d:.07s"><div class="in"><span class="word">React</span></div></div>
+        <div class="tile frame2 reveal" style="--d:.14s"><div class="in"><span class="word">Node.js</span></div></div>
+        <div class="tile frame2 reveal" style="--d:.21s"><div class="in"><span class="word">MongoDB</span></div></div>
+        <div class="tile frame2 reveal" style="--d:.28s"><div class="in"><span class="word">MySQL</span></div></div>
       </div>
-      <div class="card skill-card">
-        <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>Tools &amp; Database</h3>
-        <ul><li>MongoDB / Mongoose</li><li>Git &amp; GitHub</li><li>Postman</li><li>VS Code</li><li>Vercel / Render</li><li>Linux (Ubuntu/Debian) &amp; Bash</li></ul>
-      </div>
-      <div class="card skill-card">
-        <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3L2 8.5l10 5.5 10-5.5L12 3z"/><path d="M6 10.8V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-5.2"/></svg>Learning</h3>
-        <ul><li>Python</li><li>Machine Learning / AI</li><li>Docker &amp; DevOps Basics</li><li>Next.js</li></ul>
-      </div>
-    </div>
-  </div>
-</section>
 
-<!-- PUBLICATIONS -->
-<section class="section reveal" id="publications">
-  <div class="wrap">
-    <div class="section-head">
-      <p class="eyebrow">Publications</p>
-      <h2>Research &amp; articles</h2>
+      <div class="label-bar light frame reveal">
+        <div class="in">plus the tools around them</div>
+      </div>
+      <div class="tiles-small">
+        <div class="tile frame2 reveal"><div class="in"><span class="word">Tailwind CSS</span></div></div>
+        <div class="tile frame2 reveal" style="--d:.05s"><div class="in"><span class="word">Next.js</span></div></div>
+        <div class="tile frame2 reveal" style="--d:.1s"><div class="in"><span class="word">Express</span></div></div>
+        <div class="tile frame2 reveal" style="--d:.15s"><div class="in"><span class="word">Socket.io</span></div></div>
+        <div class="tile frame2 reveal" style="--d:.2s"><div class="in"><span class="word">Docker</span></div></div>
+        <div class="tile frame2 reveal" style="--d:.25s"><div class="in"><span class="word">Linux</span></div></div>
+        <div class="tile frame2 reveal"><div class="in"><span class="word">Git &amp; GitHub</span></div></div>
+        <div class="tile frame2 reveal" style="--d:.05s"><div class="in"><span class="word">REST APIs</span></div></div>
+        <div class="tile frame2 reveal" style="--d:.1s"><div class="in"><span class="word">Postman</span></div></div>
+        <div class="tile frame2 reveal" style="--d:.15s"><div class="in"><span class="word">Vercel</span></div></div>
+        <div class="tile frame2 reveal" style="--d:.2s"><div class="in"><span class="word">Python</span></div></div>
+        <div class="tile frame2 reveal" style="--d:.25s"><div class="in"><span class="word">PHP</span></div></div>
+      </div>
     </div>
-    <div class="pub-grid">
-      <article class="card pub">
-        <span class="pub-badge">IEEE Publication</span>
-        <h3>An Explainable Hybrid Transformer-Based Lightweight Framework for Lung Cancer Classification</h3>
-        <p>Proposed a lightweight hybrid MobileNetV3-Vision Transformer framework with Explainable AI (XAI) techniques for lung cancer classification from histopathological images, achieving high diagnostic accuracy and model interpretability.</p>
-        <a class="pub-link" href="https://ieeexplore.ieee.org/document/11429412" target="_blank" rel="noopener noreferrer">View Paper <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg></a>
-      </article>
-      <article class="card pub">
-        <span class="pub-badge springer">Springer Nature Publication (2026)</span>
-        <h3>Harnessing AI for Early Detection of Tomato Leaf Diseases: A Machine Learning Perspective</h3>
-        <p>Developed an AI-based tomato leaf disease detection system using YOLOv9 to classify multiple plant diseases, improving early diagnosis and supporting precision agriculture. Presented at the International Conference on Data Science, AI and Applications.</p>
-        <a class="pub-link" href="https://link.springer.com/chapter/10.1007/978-3-032-11355-9_17" target="_blank" rel="noopener noreferrer">View Paper <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg></a>
-      </article>
-    </div>
-  </div>
-</section>
+  </section>
 
-<!-- CONTACT -->
-<section class="section reveal" id="contact">
-  <div class="wrap">
-    <div class="section-head">
-      <p class="eyebrow">Contact</p>
-      <h2>Let&rsquo;s build something meaningful</h2>
-      <p class="lead">If you&rsquo;re hiring for a junior frontend or full-stack role, I&rsquo;d love to connect. I&rsquo;m ready to learn quickly, contribute consistently, and grow with a good team.</p>
-    </div>
-    <div class="card">
-      <div class="contact-grid">
-        <div>
-          <h3>Get in touch directly</h3>
-          <div class="info-list">
-            <div class="info-item">
-              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
-              <div><small>Email</small><a href="mailto:mdsaifulislam22203@gmail.com">mdsaifulislam22203@gmail.com</a></div>
-            </div>
-            <div class="info-item">
-              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.13.96.36 1.9.7 2.8a2 2 0 01-.45 2.1L8.1 9.9a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0122 16.9z"/></svg></span>
-              <div><small>Phone</small><a href="tel:+8801778384700">+8801778384700</a></div>
-            </div>
-            <div class="info-item">
-              <span class="ic"><svg fill="currentColor" aria-hidden="true"><use href="#i-wa"/></svg></span>
-              <div><small>WhatsApp</small><a href="https://wa.me/8801778384700" target="_blank" rel="noopener noreferrer">+8801778384700</a></div>
-            </div>
-            <div class="info-item">
-              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1116 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
-              <div><small>Location</small><span class="val">Dhaka, Bangladesh</span></div>
+  <section id="projects" style="padding-top:0">
+    <div class="wrap">
+      <h2 class="px reveal">projects i run</h2>
+
+      <div class="projects">
+        <a class="proj reveal" href="https://github.com/mdsaifullislam/inventory-management" target="_blank" rel="noopener noreferrer" aria-label="Inventory Management System on GitHub">
+          <div class="proj-panel frame">
+            <div class="in">
+              <div class="chrome" aria-hidden="true">
+                <span class="dots"><i></i><i></i><i></i></span>
+                <span class="url">inventory — laravel</span>
+              </div>
+              <div class="scene art-green">
+                <span class="pxsq" style="top:18%;left:12%" aria-hidden="true"></span>
+                <span class="pxsq g" style="top:26%;right:14%" aria-hidden="true"></span>
+                <span class="pxsq" style="bottom:20%;left:20%" aria-hidden="true"></span>
+                <span class="glyph" aria-hidden="true">▦</span>
+              </div>
             </div>
           </div>
-          <div class="socials" style="margin-top:22px">
-            <a href="https://github.com/mdsaifullislam" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile"><svg fill="currentColor" aria-hidden="true"><use href="#i-gh"/></svg></a>
-            <a href="https://www.linkedin.com/in/mdsaifullislam/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile"><svg fill="currentColor" aria-hidden="true"><use href="#i-li"/></svg></a>
-            <a href="https://www.facebook.com/mdsaifullislam.me" target="_blank" rel="noopener noreferrer" aria-label="Facebook profile"><svg fill="currentColor" aria-hidden="true"><use href="#i-fb"/></svg></a>
-            <a href="https://www.instagram.com/saiful_soton/" target="_blank" rel="noopener noreferrer" aria-label="Instagram profile"><svg fill="currentColor" aria-hidden="true"><use href="#i-ig"/></svg></a>
+          <div class="proj-stats">
+            <div class="pstat"><div class="k">stack</div><div class="v">Laravel 13</div><div class="c">+ tailwind + vite</div></div>
+            <div class="pstat"><div class="k">focus</div><div class="v">stock</div><div class="c">warehouses + safety levels</div></div>
+            <div class="pstat"><div class="k">access</div><div class="v">role-based</div><div class="c">admin approvals</div></div>
           </div>
+          <h3>Inventory Management System</h3>
+          <p class="desc">stock tracking and warehouse organisation with safety-stock approvals, an employee directory, and CSV report export.</p>
+          <span class="plink">github.com/mdsaifullislam/inventory-management <span class="arrow" aria-hidden="true">↗</span></span>
+        </a>
+
+        <a class="proj reveal" style="--d:.1s" href="https://github.com/mdsaifullislam/transiQo" target="_blank" rel="noopener noreferrer" aria-label="transiQo on GitHub">
+          <div class="proj-panel frame">
+            <div class="in">
+              <div class="chrome" aria-hidden="true">
+                <span class="dots"><i></i><i></i><i></i></span>
+                <span class="url">transiqo — mern</span>
+              </div>
+              <div class="scene art-blue">
+                <span class="pxsq g" style="top:20%;left:16%" aria-hidden="true"></span>
+                <span class="pxsq" style="top:30%;right:12%" aria-hidden="true"></span>
+                <span class="pxsq" style="bottom:18%;right:22%" aria-hidden="true"></span>
+                <span class="glyph" aria-hidden="true">tq</span>
+              </div>
+            </div>
+          </div>
+          <div class="proj-stats">
+            <div class="pstat"><div class="k">stack</div><div class="v">MERN</div><div class="c">mongo + express + react</div></div>
+            <div class="pstat"><div class="k">realtime</div><div class="v">Socket.io</div><div class="c">live driver matching</div></div>
+            <div class="pstat"><div class="k">dashboards</div><div class="v">3</div><div class="c">passenger · driver · admin</div></div>
+          </div>
+          <h3>transiQo</h3>
+          <p class="desc">a ride-sharing platform with real-time matching, Leaflet/OSRM routing and fare calculation, and printable PDF receipts.</p>
+          <span class="plink">github.com/mdsaifullislam/transiQo <span class="arrow" aria-hidden="true">↗</span></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="work" style="padding-top:0">
+    <div class="wrap">
+      <div class="work-head">
+        <h2 class="px reveal">more work.<br>a few favorites.</h2>
+        <p class="reveal">systems, research and experiments — built with Laravel, the MERN stack and a lot of linux.</p>
+      </div>
+
+      <div class="work-grid">
+        <a class="work-item reveal" href="https://github.com/mdsaifullislam/medtour" target="_blank" rel="noopener noreferrer" aria-label="MedTour Services on GitHub">
+          <div class="work-panel frame"><div class="in">
+            <div class="scene art-peach"><div class="laptop"><span class="glyph" aria-hidden="true">✚</span></div></div>
+          </div></div>
+          <div class="work-title"><h3>MedTour Services</h3><span class="go-chip" aria-hidden="true">↗</span></div>
+          <p class="work-meta">healthcare travel · php + mysql · github ↗</p>
+        </a>
+
+        <a class="work-item reveal" style="--d:.07s" href="https://github.com/mdsaifullislam/inventory-management" target="_blank" rel="noopener noreferrer" aria-label="Inventory Management System on GitHub">
+          <div class="work-panel frame"><div class="in">
+            <div class="scene art-green"><div class="laptop"><span class="glyph" aria-hidden="true">▦</span></div></div>
+          </div></div>
+          <div class="work-title"><h3>Inventory Management System</h3><span class="go-chip" aria-hidden="true">↗</span></div>
+          <p class="work-meta">stock + warehouses · Laravel 13 · github ↗</p>
+        </a>
+
+        <a class="work-item reveal" style="--d:.14s" href="https://github.com/mdsaifullislam/transiQo" target="_blank" rel="noopener noreferrer" aria-label="transiQo on GitHub">
+          <div class="work-panel frame"><div class="in">
+            <div class="scene art-blue"><div class="laptop"><span class="glyph" aria-hidden="true">tq</span></div></div>
+          </div></div>
+          <div class="work-title"><h3>transiQo</h3><span class="go-chip" aria-hidden="true">↗</span></div>
+          <p class="work-meta">ride-sharing · MERN + Socket.io · github ↗</p>
+        </a>
+
+        <a class="work-item reveal" href="https://ieeexplore.ieee.org/document/11429412" target="_blank" rel="noopener noreferrer" aria-label="Lung Cancer Classification paper on IEEE">
+          <div class="work-panel frame"><div class="in">
+            <div class="scene art-lilac"><div class="laptop"><span class="glyph" aria-hidden="true">ai</span></div></div>
+          </div></div>
+          <div class="work-title"><h3>Lung Cancer Classification</h3><span class="go-chip" aria-hidden="true">↗</span></div>
+          <p class="work-meta">explainable hybrid transformer · IEEE ↗</p>
+        </a>
+
+        <a class="work-item reveal" style="--d:.07s" href="https://link.springer.com/chapter/10.1007/978-3-032-11355-9_17" target="_blank" rel="noopener noreferrer" aria-label="Tomato Leaf Disease Detection chapter on Springer">
+          <div class="work-panel frame"><div class="in">
+            <div class="scene art-mint"><div class="laptop"><span class="glyph" aria-hidden="true">ml</span></div></div>
+          </div></div>
+          <div class="work-title"><h3>Tomato Leaf Disease Detection</h3><span class="go-chip" aria-hidden="true">↗</span></div>
+          <p class="work-meta">YOLOv9 early detection · Springer ↗</p>
+        </a>
+
+        <a class="work-item reveal" style="--d:.14s" href="https://github.com/mdsaifullislam/saifulislam-portfolio" target="_blank" rel="noopener noreferrer" aria-label="This portfolio on GitHub">
+          <div class="work-panel frame"><div class="in">
+            <div class="scene art-yellow"><div class="laptop"><span class="glyph" aria-hidden="true">s.</span></div></div>
+          </div></div>
+          <div class="work-title"><h3>Portfolio</h3><span class="go-chip" aria-hidden="true">↗</span></div>
+          <p class="work-meta">this very site · pixel world · github ↗</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" style="padding-top:0">
+    <div class="wrap">
+      <h2 class="px reveal">a bit about me</h2>
+      <div class="about-grid">
+        <div class="paras reveal">
+          <p>i'm saiful, a <strong>full-stack developer</strong> from dhaka and a <strong>BSc CSE</strong> graduate of IUBAT (cgpa 3.27). i started out building websites and never really stopped.</p>
+          <p>now i'm <strong>Executive – Web Development at Potaka IT</strong> (sep 2026 – present), building and maintaining web systems, product data and store operations. before that: inventory, ride-sharing and healthcare-travel systems.</p>
+          <p>i like <span class="hl">shipping fast</span>, real numbers, linux, and things made with care — plus <strong>2 published research papers</strong>, one with IEEE and one with Springer.</p>
         </div>
-        <div>
-          <h3>Send a message</h3>
-          <p style="font-size:.92rem;color:var(--muted);margin:8px 0 18px">This form opens your email app with the message pre-filled.</p>
-          <form class="contact-form" id="contactForm">
-            <div><label for="cf-name">Your name</label><input id="cf-name" name="name" type="text" autocomplete="name" required></div>
-            <div><label for="cf-email">Your email</label><input id="cf-email" name="email" type="email" autocomplete="email" required></div>
-            <div><label for="cf-subject">Subject</label><input id="cf-subject" name="subject" type="text" required></div>
-            <div><label for="cf-message">Message</label><textarea id="cf-message" name="message" required></textarea></div>
-            <button class="btn btn-primary" type="submit">Send via Email</button>
-          </form>
+        <div class="panel frame reveal" style="--d:.1s">
+          <div class="in">
+            <h3>right now</h3>
+            <ul class="now">
+              <li>building web systems at Potaka IT</li>
+              <li>shipping Laravel + React projects</li>
+              <li>open to software engineering opportunities</li>
+            </ul>
+            <hr>
+            <h3>experience &amp; education</h3>
+            <div class="exp-row"><b>Potaka IT — Executive, Web Development</b><span>2026 – present</span></div>
+            <div class="exp-row"><b>IUBAT — BSc in CSE, cgpa 3.27</b><span>2022 – 2026</span></div>
+            <div class="exp-row"><b>Govt. Rajendra College — HSC, gpa 5.00</b><span>2020</span></div>
+            <div class="exp-row"><b>Komorpur Abdul Aziz Institution — SSC, gpa 5.00</b><span>2018</span></div>
+            <hr>
+            <h3>what i use</h3>
+            <div class="chips">
+              <span class="chip"><span>laravel</span></span><span class="chip"><span>php</span></span><span class="chip"><span>react</span></span><span class="chip"><span>node.js</span></span><span class="chip"><span>express</span></span><span class="chip"><span>mongodb</span></span><span class="chip"><span>mysql</span></span><span class="chip"><span>tailwind css</span></span><span class="chip"><span>rest apis</span></span><span class="chip"><span>socket.io</span></span><span class="chip"><span>git &amp; github</span></span><span class="chip"><span>linux</span></span><span class="chip"><span>docker</span></span><span class="chip"><span>next.js</span></span><span class="chip"><span>python</span></span>
+            </div>
+          </div>
         </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
+
 </main>
 
-<footer class="site">
-  <div class="wrap">
-    <div class="footer-in">
-      <div>
-        <h3>Md Saiful Islam</h3>
-        <p>Full stack web developer based in Dhaka, Bangladesh, specialising in Laravel and the MERN stack.</p>
-        <div class="socials" style="margin-top:18px">
-          <a href="https://github.com/mdsaifullislam" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile"><svg fill="currentColor" aria-hidden="true"><use href="#i-gh"/></svg></a>
-          <a href="https://www.linkedin.com/in/mdsaifullislam/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile"><svg fill="currentColor" aria-hidden="true"><use href="#i-li"/></svg></a>
-          <a href="https://www.facebook.com/mdsaifullislam.me" target="_blank" rel="noopener noreferrer" aria-label="Facebook profile"><svg fill="currentColor" aria-hidden="true"><use href="#i-fb"/></svg></a>
-          <a href="https://wa.me/8801778384700" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp"><svg fill="currentColor" aria-hidden="true"><use href="#i-wa"/></svg></a>
-          <a href="https://www.instagram.com/saiful_soton/" target="_blank" rel="noopener noreferrer" aria-label="Instagram profile"><svg fill="currentColor" aria-hidden="true"><use href="#i-ig"/></svg></a>
+<footer id="contact">
+  <div class="footer-scene">
+    <div class="dither top" aria-hidden="true"></div>
+    <h2 class="px reveal">building something?<br><span class="plaque frame"><span class="in">say hi.</span></span></h2>
+    <div class="contact-card frame reveal" style="--d:.1s">
+      <div class="in">
+        <p>have a project, a role, or just want to talk shop? my inbox is open.</p>
+        <div class="contact-btns">
+          <a class="btn btn-green frame" href="mailto:mdsaifulislam22203@gmail.com"><span class="in">email me →</span></a>
+          <button class="btn btn-cream frame" id="copy-email" type="button" style="font:inherit;cursor:pointer"><span class="in" id="copy-label">copy email</span></button>
         </div>
-      </div>
-      <nav aria-label="Footer">
-        <h4>Quick Links</h4>
-        <ul>
-          <li><a href="#about">About</a></li>
-          <li><a href="#experience">Experience</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="#publications">Publications</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </nav>
-      <div>
-        <h4>Contact</h4>
-        <ul>
-          <li><a href="mailto:mdsaifulislam22203@gmail.com">mdsaifulislam22203@gmail.com</a></li>
-          <li><a href="tel:+8801778384700">+8801778384700</a></li>
-          <li>Dhaka, Bangladesh</li>
-          <li><a href="MD_SAIFUL_ISLAM_RESUME.pdf" download="MD_SAIFUL_ISLAM_RESUME.pdf">Download Resume (PDF)</a></li>
-        </ul>
+        <a class="contact-mail" href="mailto:mdsaifulislam22203@gmail.com"><span class="dot" aria-hidden="true"></span>mdsaifulislam22203@gmail.com</a>
+        <span class="contact-phone">or call / whatsapp: <a href="tel:+8801778384700">+8801778384700</a></span>
+        <hr>
+        <nav class="socials" aria-label="social links">
+          <a href="https://github.com/mdsaifullislam" target="_blank" rel="noopener noreferrer">github <span class="arrow" aria-hidden="true">↗</span></a>
+          <a href="https://www.linkedin.com/in/mdsaifullislam/" target="_blank" rel="noopener noreferrer">linkedin <span class="arrow" aria-hidden="true">↗</span></a>
+          <a href="https://www.facebook.com/mdsaifullislam.me" target="_blank" rel="noopener noreferrer">facebook <span class="arrow" aria-hidden="true">↗</span></a>
+          <a href="https://www.instagram.com/saiful_soton/" target="_blank" rel="noopener noreferrer">instagram <span class="arrow" aria-hidden="true">↗</span></a>
+          <a href="https://wa.me/8801778384700" target="_blank" rel="noopener noreferrer">whatsapp <span class="arrow" aria-hidden="true">↗</span></a>
+        </nav>
       </div>
     </div>
-    <div class="footer-bottom">
-      <span>&copy; <span id="year">2026</span> Md Saiful Islam. All rights reserved.</span>
-      <span>Full Stack Web Developer — Laravel &amp; MERN</span>
+    <div class="dither bottom" aria-hidden="true"></div>
+  </div>
+  <div class="wrap">
+    <div class="bottom-bar">
+      <span class="made">made in dhaka · 2026</span>
+      <a href="#top">back to top ↑</a>
     </div>
   </div>
 </footer>
 
-<!-- MODALS -->
-<div class="modal" id="modal-inventory" role="dialog" aria-modal="true" aria-labelledby="modal-inventory-title" hidden>
-  <div class="modal-backdrop" data-close></div>
-  <div class="modal-box">
-    <button class="modal-close" type="button" data-close aria-label="Close dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
-    <h2 id="modal-inventory-title">Inventory Management System</h2>
-    <p class="sub">Laravel 13 + Tailwind CSS + Vite</p>
-    <h3>Overview</h3>
-    <p>A modern, full-featured web application built on Laravel 13, Tailwind CSS, and Vite, designed to streamline stock tracking, warehouse organization, employee management, and report export. It includes a responsive public landing page, with logged-in users redirected straight to the main dashboard.</p>
-    <h3>Key Features</h3>
-    <ul>
-      <li><strong>Interactive dashboard:</strong> key inventory metrics (total products, warehouses, categories, and item types), a visual breakdown of products per item type, and the latest products added.</li>
-      <li><strong>Advanced stock controls:</strong> per-product safety stock limits and available stock tracking, with warning badges when levels drop.</li>
-      <li><strong>Role-based approval:</strong> employees require Administrator approval to check out stock below safety thresholds.</li>
-      <li><strong>Warehouse management:</strong> multiple storage facilities with auto-generated unique warehouse codes (e.g. WH-001).</li>
-      <li><strong>Dynamic product codes:</strong> codes generated automatically from the item type prefix (e.g. ELEC0001, ACC0001), enforced on the backend.</li>
-      <li><strong>Employee directory:</strong> CRUD for employee profiles, departments, designations, and contacts, with auto-generated employee IDs (e.g. EMP-001).</li>
-      <li><strong>Reporting &amp; export:</strong> stock distribution across warehouses and categories, with full inventory export as a downloadable CSV file.</li>
-      <li><strong>Security &amp; authentication:</strong> registration, login, session management, and profile controls powered by Laravel Breeze.</li>
-    </ul>
-    <h3>Tech Stack</h3>
-    <div class="chips"><span class="chip chip-grey">PHP 8.3+</span><span class="chip chip-grey">Laravel 13</span><span class="chip chip-grey">Vite</span><span class="chip chip-grey">Tailwind CSS</span><span class="chip chip-grey">Alpine.js</span><span class="chip chip-grey">Blade Templates</span><span class="chip chip-grey">SQLite / MySQL / PostgreSQL</span><span class="chip chip-grey">Laravel Breeze</span><span class="chip chip-grey">PHPUnit</span></div>
-    <div class="modal-foot">
-      <a class="btn btn-ghost btn-sm" href="https://github.com/mdsaifullislam/inventory-management" target="_blank" rel="noopener noreferrer">View on GitHub</a>
-      <button class="btn btn-primary btn-sm" type="button" data-close>Close</button>
-    </div>
-  </div>
-</div>
-
-<div class="modal" id="modal-transiqo" role="dialog" aria-modal="true" aria-labelledby="modal-transiqo-title" hidden>
-  <div class="modal-backdrop" data-close></div>
-  <div class="modal-box">
-    <button class="modal-close" type="button" data-close aria-label="Close dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
-    <h2 id="modal-transiqo-title">transiQo — Ride-Sharing Platform</h2>
-    <p class="sub">MERN Stack + Socket.IO + Leaflet Maps</p>
-    <h3>Overview</h3>
-    <p>transiQo is a modern, full-stack ride-sharing application built with the MERN stack (MongoDB, Express, React, Node.js). It features real-time Socket.IO communication, Leaflet-powered map routing, dynamic fare calculation, a cash payment flow, and separate dashboards for passengers, drivers, and admins.</p>
-    <h3>Key Features</h3>
-    <ul>
-      <li><strong>Passengers:</strong> interactive map pickup/dropoff selection, live OSRM routing with distance and time estimates, real-time driver matching via Socket.IO, and trip history with printable PDF receipts.</li>
-      <li><strong>Drivers:</strong> online/offline availability toggle with persistence, instant live ride-request notifications, full trip lifecycle control (accept, start, complete), and an earnings dashboard.</li>
-      <li><strong>Admins:</strong> platform-wide statistics dashboard, comprehensive user and driver management, and active ride oversight.</li>
-      <li><strong>Platform:</strong> JWT authentication with bcrypt, bi-directional Socket.IO events including live driver location streaming, and a responsive dark UI.</li>
-    </ul>
-    <h3>Tech Stack</h3>
-    <div class="chips"><span class="chip chip-grey">React 18</span><span class="chip chip-grey">Vite</span><span class="chip chip-grey">Tailwind CSS</span><span class="chip chip-grey">Leaflet</span><span class="chip chip-grey">Node.js</span><span class="chip chip-grey">Express</span><span class="chip chip-grey">Socket.IO</span><span class="chip chip-grey">MongoDB / Mongoose</span><span class="chip chip-grey">JWT</span><span class="chip chip-grey">OSRM / OpenStreetMap</span></div>
-    <div class="modal-foot">
-      <a class="btn btn-ghost btn-sm" href="https://github.com/mdsaifullislam/transiQo" target="_blank" rel="noopener noreferrer">View on GitHub</a>
-      <button class="btn btn-primary btn-sm" type="button" data-close>Close</button>
-    </div>
-  </div>
-</div>
-
-<div class="modal" id="modal-medtour" role="dialog" aria-modal="true" aria-labelledby="modal-medtour-title" hidden>
-  <div class="modal-backdrop" data-close></div>
-  <div class="modal-box">
-    <button class="modal-close" type="button" data-close aria-label="Close dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
-    <h2 id="modal-medtour-title">MedTour Services — Management System</h2>
-    <p class="sub">PHP 8 + MySQL + Tailwind CSS</p>
-    <h3>Overview</h3>
-    <p>MedTour Services is a comprehensive, multi-role web-based application designed to bridge the gap between world-class medical healthcare and international travel support. The system manages patient registrations, specialist consultations, hospital bookings, accommodation reservations, transport scheduling, and visa processing under a unified portal.</p>
-    <h3>Key Features</h3>
-    <ul>
-      <li><strong>Patient portal:</strong> dashboard metrics for appointments, transport, and visas; booking for doctor visits, hotel stays, and airport transport; medical entry visa assistance; and booking status tracking.</li>
-      <li><strong>Doctor portal:</strong> specialization, experience, and fee profiles; patient appointment management and status updates; tracking of total and upcoming appointments.</li>
-      <li><strong>Admin portal:</strong> complete logistics control over hotels, transport, and hospitals; booking status actions; account provisioning, registrations, and profile verification.</li>
-    </ul>
-    <h3>Tech Stack</h3>
-    <div class="chips"><span class="chip chip-grey">PHP 8.x</span><span class="chip chip-grey">MySQL / MariaDB</span><span class="chip chip-grey">Prepared SQL &amp; Triggers</span><span class="chip chip-grey">HTML5 / CSS3</span><span class="chip chip-grey">Vanilla JS</span><span class="chip chip-grey">Tailwind CSS</span></div>
-    <div class="modal-foot">
-      <a class="btn btn-ghost btn-sm" href="https://github.com/mdsaifullislam/medtour" target="_blank" rel="noopener noreferrer">View on GitHub</a>
-      <button class="btn btn-primary btn-sm" type="button" data-close>Close</button>
-    </div>
-  </div>
-</div>
-
-<button id="toTop" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
-
 <script>
 (function(){
   "use strict";
-  var yearEl=document.getElementById('year');
-  if(yearEl){yearEl.textContent=new Date().getFullYear();}
+  var reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  /* Mobile menu */
-  var burger=document.getElementById('burger'),mobileNav=document.getElementById('mobileNav');
-  function closeMenu(){mobileNav.classList.remove('open');burger.setAttribute('aria-expanded','false');burger.setAttribute('aria-label','Open menu');}
-  burger.addEventListener('click',function(){
-    var open=mobileNav.classList.toggle('open');
-    burger.setAttribute('aria-expanded',open?'true':'false');
-    burger.setAttribute('aria-label',open?'Close menu':'Open menu');
-  });
-  mobileNav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',closeMenu);});
-
-  /* Scroll reveal */
-  var reduceMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var revealEls=document.querySelectorAll('.reveal');
-  if(reduceMotion||!('IntersectionObserver' in window)){
-    revealEls.forEach(function(el){el.classList.add('in');});
-  }else{
-    var ro=new IntersectionObserver(function(entries){
-      entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target);}});
-    },{threshold:0.08});
-    revealEls.forEach(function(el){ro.observe(el);});
-  }
-
-  /* Active nav highlighting */
-  var navLinks=document.querySelectorAll('nav.main a');
-  var sections=['about','experience','projects','skills','publications','contact'].map(function(id){return document.getElementById(id);}).filter(Boolean);
-  if('IntersectionObserver' in window&&sections.length){
-    var so=new IntersectionObserver(function(entries){
-      entries.forEach(function(e){
-        if(e.isIntersecting){
-          navLinks.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id);});
-        }
-      });
-    },{rootMargin:'-40% 0px -55% 0px'});
-    sections.forEach(function(s){so.observe(s);});
-  }
-
-  /* Modals */
-  var lastFocus=null,openModalEl=null;
-  function openModal(modal){
-    lastFocus=document.activeElement;openModalEl=modal;
-    modal.hidden=false;
-    requestAnimationFrame(function(){modal.classList.add('open');});
-    document.body.style.overflow='hidden';
-    var closeBtn=modal.querySelector('.modal-close');
-    if(closeBtn){closeBtn.focus();}
-  }
-  function closeModal(modal){
-    modal.classList.remove('open');modal.hidden=true;openModalEl=null;
-    document.body.style.overflow='';
-    if(lastFocus&&lastFocus.focus){lastFocus.focus();}
-  }
-  document.querySelectorAll('[data-modal]').forEach(function(btn){
-    btn.addEventListener('click',function(){
-      var m=document.getElementById(btn.getAttribute('data-modal'));
-      if(m){openModal(m);}
-    });
-  });
-  document.querySelectorAll('.modal').forEach(function(modal){
-    modal.querySelectorAll('[data-close]').forEach(function(el){
-      el.addEventListener('click',function(){closeModal(modal);});
-    });
-  });
-  document.addEventListener('keydown',function(e){
-    if(!openModalEl){return;}
-    if(e.key==='Escape'){closeModal(openModalEl);return;}
-    if(e.key==='Tab'){
-      var f=openModalEl.querySelectorAll('a[href],button:not([disabled]),input,textarea,[tabindex]:not([tabindex="-1"])');
-      var list=Array.prototype.filter.call(f,function(el){return el.offsetParent!==null;});
-      if(!list.length){return;}
-      var first=list[0],last=list[list.length-1];
-      if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();}
-      else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}
+  /* loading screen */
+  var loader=document.getElementById("loader");
+  if(loader){
+    if(reduced){loader.remove();}
+    else{
+      var squares=loader.querySelectorAll(".squares i");
+      var start=Date.now(), heroReady=false, filled=0, finished=false;
+      var img=new Image();
+      img.onload=img.onerror=function(){heroReady=true;};
+      img.src="images/valley-day.webp";
+      function finish(){
+        if(finished)return;finished=true;
+        squares.forEach(function(s){s.classList.add("on");});
+        setTimeout(function(){
+          loader.classList.add("done");
+          setTimeout(function(){if(loader.parentNode)loader.remove();},500);
+        },120);
+      }
+      var tick=setInterval(function(){
+        var elapsed=Date.now()-start;
+        var target=heroReady?10:Math.min(8,Math.floor(elapsed/110));
+        while(filled<target&&filled<10){squares[filled].classList.add("on");filled++;}
+        if((heroReady&&elapsed>=600)||elapsed>=2000){clearInterval(tick);finish();}
+      },90);
     }
-  });
+  }
 
-  /* Contact form -> mailto */
-  var form=document.getElementById('contactForm');
-  form.addEventListener('submit',function(e){
-    e.preventDefault();
-    var name=document.getElementById('cf-name').value.trim();
-    var email=document.getElementById('cf-email').value.trim();
-    var subject=document.getElementById('cf-subject').value.trim();
-    var message=document.getElementById('cf-message').value.trim();
-    var body='Name: '+name+'\nEmail: '+email+'\n\n'+message;
-    window.location.href='mailto:mdsaifulislam22203@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
-  });
-
-  /* Back to top */
-  var toTop=document.getElementById('toTop');
-  window.addEventListener('scroll',function(){
-    toTop.classList.toggle('show',window.scrollY>600);
+  /* header hide/show + mobile menu */
+  var header=document.getElementById("site-header");
+  var lastY=window.scrollY;
+  window.addEventListener("scroll",function(){
+    var y=window.scrollY;
+    if(y>140&&y>lastY+4){header.classList.add("hide");}
+    else if(y<lastY-4||y<=140){header.classList.remove("hide");}
+    lastY=y;
   },{passive:true});
-  toTop.addEventListener('click',function(){
-    window.scrollTo({top:0,behavior:reduceMotion?'auto':'smooth'});
+  var burger=document.getElementById("burger");
+  burger.addEventListener("click",function(){
+    var open=header.classList.toggle("open");
+    burger.setAttribute("aria-expanded",open?"true":"false");
+    burger.setAttribute("aria-label",open?"close menu":"open menu");
+  });
+  document.querySelectorAll(".mobile-nav a").forEach(function(a){
+    a.addEventListener("click",function(){header.classList.remove("open");burger.setAttribute("aria-expanded","false");});
+  });
+
+  /* scroll reveal */
+  var items=document.querySelectorAll(".reveal");
+  if(reduced||!("IntersectionObserver" in window)){
+    items.forEach(function(el){el.classList.add("in");});
+  }else{
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}
+      });
+    },{threshold:.1,rootMargin:"0px 0px -40px 0px"});
+    items.forEach(function(el){io.observe(el);});
+  }
+
+  /* movable pixel character */
+  var hero=document.getElementById("hero");
+  var meadow=document.getElementById("meadow");
+  var charEl=document.getElementById("char");
+  var bubble=document.getElementById("char-bubble");
+  var bubbleText=document.getElementById("char-bubble-text");
+  var hint=document.getElementById("meadow-hint");
+  var pos={x:0,y:0}, placed=false, rafId=null, arrivals=0;
+  var lines=["hi! i'm saiful","let's build something"];
+  function heroSize(){return{w:hero.clientWidth,h:hero.clientHeight};}
+  function clampPos(x,y){
+    var s=heroSize();
+    return{x:Math.max(46,Math.min(s.w-46,x)),y:Math.max(s.h*0.64,Math.min(s.h-34,y))};
+  }
+  function render(){
+    charEl.style.transform="translate("+pos.x+"px,"+pos.y+"px) translate(-50%,-100%)";
+    charEl.classList.toggle("bubble-left",pos.x>heroSize().w*0.72);
+  }
+  function placeStart(){
+    var s=heroSize();
+    pos=clampPos(Math.max(70,s.w*0.07),s.h-48);
+    placed=true;render();
+  }
+  function popBubble(text){
+    if(text){bubbleText.textContent=text;}
+    bubble.classList.remove("pop");void bubble.offsetWidth;bubble.classList.add("pop");
+  }
+  function arrive(){
+    charEl.classList.remove("walking");
+    charEl.style.setProperty("--face","1");
+    arrivals++;
+    popBubble(lines[arrivals%lines.length]);
+  }
+  function walkTo(tx,ty){
+    var target=clampPos(tx,ty);
+    if(hint){hint.classList.add("gone");}
+    if(rafId){cancelAnimationFrame(rafId);rafId=null;}
+    var dx=target.x-pos.x, dy=target.y-pos.y;
+    var dist=Math.hypot(dx,dy);
+    if(reduced||dist<4){pos=target;render();arrive();return;}
+    charEl.style.setProperty("--face",dx<0?"-1":"1");
+    charEl.classList.add("walking");
+    var startX=pos.x,startY=pos.y,startT=null;
+    var duration=Math.max(280,dist/260*1000);
+    function step(t){
+      if(!startT){startT=t;}
+      var k=Math.min(1,(t-startT)/duration);
+      pos.x=startX+dx*k;pos.y=startY+dy*k;render();
+      if(k<1){rafId=requestAnimationFrame(step);}
+      else{rafId=null;pos=target;render();arrive();}
+    }
+    rafId=requestAnimationFrame(step);
+  }
+  meadow.addEventListener("click",function(e){
+    var r=hero.getBoundingClientRect();
+    walkTo(e.clientX-r.left,e.clientY-r.top);
+  });
+  charEl.addEventListener("click",function(e){
+    e.stopPropagation();
+    if(hint){hint.classList.add("gone");}
+    charEl.classList.remove("hop","waving");void charEl.offsetWidth;
+    charEl.classList.add("hop","waving");
+    popBubble(lines[arrivals%lines.length]);
+    setTimeout(function(){charEl.classList.remove("hop","waving");},650);
+  });
+  document.addEventListener("keydown",function(e){
+    if(e.metaKey||e.ctrlKey||e.altKey){return;}
+    var tag=(e.target&&e.target.tagName)||"";
+    if(tag==="INPUT"||tag==="TEXTAREA"||tag==="SELECT"){return;}
+    var dir=0;
+    if(e.key==="ArrowLeft"||e.key==="a"||e.key==="A"){dir=-1;}
+    else if(e.key==="ArrowRight"||e.key==="d"||e.key==="D"){dir=1;}
+    else{return;}
+    var r=hero.getBoundingClientRect();
+    if(r.bottom<=0||r.top>=window.innerHeight){return;}
+    e.preventDefault();
+    walkTo(pos.x+dir*64,pos.y);
+  });
+  window.addEventListener("resize",function(){
+    if(!placed){placeStart();return;}
+    pos=clampPos(pos.x,pos.y);render();
+  });
+  placeStart();
+
+  /* copy email */
+  var copyBtn=document.getElementById("copy-email");
+  var copyLabel=document.getElementById("copy-label");
+  copyBtn.addEventListener("click",function(){
+    var email="mdsaifulislam22203@gmail.com";
+    function done(){copyLabel.textContent="copied ✓";setTimeout(function(){copyLabel.textContent="copy email";},2000);}
+    function fallback(){
+      var ta=document.createElement("textarea");
+      ta.value=email;ta.style.position="fixed";ta.style.opacity="0";
+      document.body.appendChild(ta);ta.select();
+      try{document.execCommand("copy");done();}catch(e){copyLabel.textContent=email;}
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(email).then(done).catch(fallback);
+    }else{fallback();}
   });
 })();
 </script>
